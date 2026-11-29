@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-11-29",
+    "displayDate": "November 29, 2026",
+    "slug": "sea-turtle-journey",
+    "title": "SEA TURTLE JOURNEY",
+    "duckName": "Sea Turtle Journey",
+    "storyTitleEn": "TURNING THE TIDE ON EXTINCTION",
+    "storyTitleJa": "絶滅危惧の世界最大のウミガメが新たな産卵地へ移動",
+    "image": "assets/ducks/2026-11-29-sea-turtle-journey.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Sea Turtle Journey",
+    "imageAltJa": "Sea Turtle JourneyをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "Facing extinction, the world's largest sea turtle is making a surprising move. These remarkable giant turtles are actively adapting to find safe new nesting grounds, providing a rare and hopeful bright spot for nature lovers everywhere.",
+    "storyJa": "絶滅の危機に直面している世界最大のウミガメが、驚くべき行動を見せています。これらの巨大なウミガメは環境に適応し、安全な新しい産卵地を見つけ出そうとしており、自然を愛する人々にとって貴重な明るい希望となっています。",
+    "duckEn": "New nesting spots bring fresh hope for sea turtles!",
+    "duckJa": "新しい産卵場所がウミガメたちに新たな希望をもたらします！",
+    "sourceLabel": "ScienceDaily Environment",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+    "archiveSummaryEn": "Facing extinction, the world's largest sea turtles are adapting by finding safe new nesting grounds.",
+    "archiveSummaryJa": "絶滅の危機に瀕する世界最大のウミガメが、安全な新しい産卵地を見つけて適応しています。",
+    "reasonEn": "Facing extinction, the world's largest sea turtles are adapting by finding safe new nesting grounds.",
+    "reasonJa": "絶滅の危機に瀕する世界最大のウミガメが、安全な新しい産卵地を見つけて適応しています。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-11-28",
     "displayDate": "November 28, 2026",
     "slug": "multitasking-secrets",
