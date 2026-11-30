@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-11-30",
+    "displayDate": "November 30, 2026",
+    "slug": "bee-hotel-desk",
+    "title": "BEE HOTEL DESK",
+    "duckName": "Bee Hotel Desk",
+    "storyTitleEn": "WELCOME TO THE TINIEST HOTEL IN TOWN!",
+    "storyTitleJa": "ハナバチのための小さな木製ホテル！市民科学者が取り組む街の保全活動",
+    "image": "assets/ducks/2026-11-30-bee-hotel-desk.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Bee Hotel Desk",
+    "imageAltJa": "Bee Hotel DeskをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "In South Africa, citizen scientists are opening up a whole new world for local wildlife by crafting tiny wooden hotels for solitary bees. These small guest houses offer safe havens for solitary pollinators in urban areas, showing how simple local efforts can make a big difference for nature.",
+    "storyJa": "南アフリカでは、市民科学者たちが単独で生活するハナバチのために小さな木製ホテルを手作りし、身近な生き物たちの新たな世界を切り開いています。都市部の中に作られたこの小さな宿は、大切な花粉媒介者に安全な住処を提供し、地域における日常の取り組みが自然にとって大きな力になることを示しています。",
+    "duckEn": "Welcome to the bee hotel! Every tiny room has a view.",
+    "duckJa": "ハナバチホテルへようこそ！どの部屋も眺めは最高ですよ。",
+    "sourceLabel": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-11-south-african-citizen-scientists-uncover.html",
+    "archiveSummaryEn": "Citizen scientists in South Africa are building tiny wooden hotels for solitary bees, creating safe urban havens for important pollinators!",
+    "archiveSummaryJa": "南アフリカの市民科学者たちが、単独で暮らすハナバチのために小さな木製ホテルを制作中！都市部で働くハナバチたちに安全な憩いの場を届けています。",
+    "reasonEn": "Citizen scientists in South Africa are building tiny wooden hotels for solitary bees, creating safe urban havens for important pollinators!",
+    "reasonJa": "南アフリカの市民科学者たちが、単独で暮らすハナバチのために小さな木製ホテルを制作中！都市部で働くハナバチたちに安全な憩いの場を届けています。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-11-29",
     "displayDate": "November 29, 2026",
     "slug": "sea-turtle-journey",
