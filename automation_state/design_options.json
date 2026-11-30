@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-11-30",
   "generated_at": "2026-11-30T03:09:35.748018+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-11-30/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 3,
+  "selected_image_concept": {
+    "number": 3,
+    "title_en": "Urban Garden Inspection",
+    "concept_en": "The duck mascot carefully observing bees moving into the wooden hotel using a magnifying glass.",
+    "composition_en": "Landscape macro-editorial frame. Set in a sunny urban community sanctuary, the yellow duck mascot is leaning in with a magnifying glass to admire a small wooden guest house nestled in flowering bushes. Light catches the texture of the untreated timber and bamboo, showing a solitary bee entering a tiny wooden tube. The mood is curious, gentle, and scientifically inspiring.",
+    "generation_prompt_en": "A charming editorial picture of a yellow duck mascot with a small feather tuft, dark glossy eyes, and an orange beak, curiously looking through a magnifying glass at a small wooden bee hotel tucked inside a flowering garden hedge. Golden sunlight illuminates the detailed wooden tubes and tiny bees resting nearby. Crisp, warm photography style, shallow depth of field, landscape composition, no text, no logos.",
+    "alt_en": "The yellow duck mascot looking through a magnifying glass at a small wooden bee house in a sunny garden.",
+    "title_ja": "街の庭での観察レポート",
+    "concept_ja": "虫眼鏡を使って、木製ホテルに入居するハナバチを観察する探求心あふれるアヒルの姿。",
+    "composition_ja": "横長のマクロエディトリアル構図。陽光が降り注ぐ都市のコミュニティガーデンで、アヒルのマスコットが虫眼鏡を手に持ち、生け垣に置かれた小さな木製ホテルを観察しています。木材や竹筒の質感と、ハナバチの営みをやさしく見守る雰囲気を表現しています。",
+    "alt_ja": "庭の生け垣に置かれた小さな木製ホテルを、虫眼鏡でのぞき込んで観察する黄色いアヒル。"
+  },
+  "selected_image_number": 3,
+  "selected_title_number": 3,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "WELCOME TO THE TINIEST HOTEL IN TOWN!",
+  "final_selection_reply": "3",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-11-30T03:22:22.145492+00:00"
 }
