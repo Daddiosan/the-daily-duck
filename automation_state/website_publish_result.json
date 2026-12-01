@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2026-12-01T15:09:54.235607+00:00",
+  "issue_date": "2026-12-01",
+  "image": "assets/ducks/2026-12-01-golden-duck.png",
+  "page": "ducks/2026-12-01/index.html",
+  "title": "QUACK OF DUSK!",
+  "duck_name": "Golden Duck",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}

@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-01",
+    "displayDate": "December 1, 2026",
+    "slug": "golden-duck",
+    "title": "GOLDEN DUCK",
+    "duckName": "Golden Duck",
+    "storyTitleEn": "QUACK OF DUSK!",
+    "storyTitleJa": "夕陽の光がヒマラヤ山脈を輝く黄金色に染め上げる",
+    "image": "assets/ducks/2026-12-01-golden-duck.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Golden Duck",
+    "imageAltJa": "Golden DuckをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "Nature delivered a breathtaking light show as alpenglow bathed the high peaks of the Himalayas in radiant gold. When the sun dips low on the horizon, its lingering light hits the mountain summits, illuminating them in brilliant warm hues while the surrounding valleys rest in deep shadow. It is a stunning reminder of the quiet magic that happens on Earth every day.",
+    "storyJa": "ヒマラヤの雄大な山頂が鮮やかな黄金色のアルペングローに包まれ、息をのむような光のショーが繰り広げられました。太陽が地平線近くに沈むとき、残された光が山々の頂を照らし出し、谷間が深い影に落ちる中で温かい輝きを放ちます。地球上で毎日起こる静かな魔法を思い出させてくれる美しい出来事です。",
+    "duckEn": "Quack! Even dusk looks golden when you catch the right light!",
+    "duckJa": "クワッ！光の当たり方ひとつで、夕暮れもこんなに黄金色に輝くんだね！",
+    "sourceLabel": "NASA",
+    "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+    "archiveSummaryEn": "Sunlight hits the high peaks of the Himalayas, painting the mountains in radiant golden alpenglow!",
+    "archiveSummaryJa": "太陽の光がヒマラヤの山頂を照らし、鮮やかな黄金色のアルペングローを生み出しています！",
+    "reasonEn": "Sunlight hits the high peaks of the Himalayas, painting the mountains in radiant golden alpenglow!",
+    "reasonJa": "太陽の光がヒマラヤの山頂を照らし、鮮やかな黄金色のアルペングローを生み出しています！",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-11-30",
     "displayDate": "November 30, 2026",
     "slug": "bee-hotel-desk",
