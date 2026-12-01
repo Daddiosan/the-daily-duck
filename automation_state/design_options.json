@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-01",
   "generated_at": "2026-12-01T15:02:10.708306+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-01/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 1,
+  "selected_image_concept": {
+    "number": 1,
+    "title_en": "The Golden Mountain Glow",
+    "concept_en": "A cinematic editorial landscape in which the friendly Daily Duck mascot watches alpenglow turn Himalayan peaks radiant gold while the valleys remain in deep shadow.",
+    "composition_en": "Wide landscape hero composition at low sun: layered Himalayan peaks fill the background, their snowy summits glowing amber-gold, while broad valleys recede into cool blue-violet shadow. Place the recognizable friendly yellow duck in the lower-right foreground on a simple rocky overlook, facing the illuminated peaks with a warm, quietly amazed expression. Use strong diagonal light across the mountains, generous atmospheric depth, clean premium nature-magazine styling, and a clear focal hierarchy from duck to golden summits.",
+    "generation_prompt_en": "Create one clean, modern, premium editorial landscape hero image, wide 16:9 composition. Show a recognizable friendly yellow duck mascot with an orange beak, large dark glossy eyes, a small feather tuft, and a warm approachable expression, standing in the lower-right foreground on a simple rocky overlook. The duck is gazing toward majestic Himalayan mountain peaks illuminated by low-angle sunlight in radiant golden alpenglow, with surrounding valleys falling into deep cool blue-violet shadow. Cinematic natural light, warm gold against cool shadow, atmospheric mountain depth, elegant composition, charming but not childish, realistic painterly illustration, strong focal point, polished magazine art direction. No logos, no watermarks, no UI, no readable text, no headline, no invented people or factual objects.",
+    "alt_en": "A friendly yellow duck watches Himalayan peaks glowing gold above shadowed valleys at low sun.",
+    "title_ja": "黄金色に輝く山々",
+    "concept_ja": "親しみやすいデイリー・ダックのマスコットが、ヒマラヤの山頂を黄金色に染めるアルペングローを見つめる、映画的な自然風景です。",
+    "composition_ja": "横長のヒーロー構図。低い太陽の光を受けて雪の山頂が琥珀色に輝き、広い谷間は青紫色の深い影へと沈みます。手前右側の岩場に、オレンジ色のくちばし、大きくつややかな黒い目、小さな羽毛の房を持つ黄色いアヒルを配置し、山々を見つめる穏やかな驚きの表情にします。暖かな光と冷たい影の対比を活かした、洗練された自然誌風の表現です。",
+    "alt_ja": "低い太陽に照らされて黄金色に輝くヒマラヤの山頂を、黄色いアヒルが影の谷間から見つめている。"
+  },
+  "selected_image_number": 1,
+  "selected_title_number": 1,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "QUACK OF DUSK!",
+  "final_selection_reply": "1",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-01T15:09:31.192590+00:00"
 }
