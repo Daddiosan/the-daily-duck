@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-02",
+    "displayDate": "December 2, 2026",
+    "slug": "the-happiness-duck",
+    "title": "THE HAPPINESS DUCK",
+    "duckName": "The Happiness Duck",
+    "storyTitleEn": "THE LONG GAME OF JOY",
+    "storyTitleJa": "600年にわたる幸福研究が示す、意外にシンプルな秘訣",
+    "image": "assets/ducks/2026-12-02-the-happiness-duck.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for The Happiness Duck",
+    "imageAltJa": "The Happiness DuckをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "Six centuries of research on happiness point toward a surprisingly simple secret: the choices we make in everyday life matter. Strong relationships, gratitude, generosity, and meaningful actions can help cultivate happiness. It is an encouraging reminder that a brighter life may grow from small, human choices made again and again.",
+    "storyJa": "600年にわたる幸福研究は、意外にシンプルな秘訣を示しています。それは、日々の暮らしで私たちが選ぶ行動が大切だということです。人との強いつながり、感謝、寛大さ、そして意味のある行動は、幸福を育む助けになります。より明るい人生は、何度も積み重ねる小さく人間らしい選択から始まるのかもしれません。",
+    "duckEn": "This duck recommends sharing kindness—and keeping a little gratitude nearby.",
+    "duckJa": "このアヒルのおすすめは、親切を分かち合い、感謝をそばに置くことです。",
+    "sourceLabel": "ScienceDaily All",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+    "archiveSummaryEn": "Six centuries of happiness research point to a simple secret: strong relationships, gratitude, generosity, and meaningful everyday choices can help cultivate happiness. #DailyDuck",
+    "archiveSummaryJa": "600年にわたる幸福研究が示す、シンプルな秘訣。人との強いつながり、感謝、寛大さ、そして意味のある日々の選択が、幸福を育む助けになります。#DailyDuck",
+    "reasonEn": "Six centuries of happiness research point to a simple secret: strong relationships, gratitude, generosity, and meaningful everyday choices can help cultivate happiness. #DailyDuck",
+    "reasonJa": "600年にわたる幸福研究が示す、シンプルな秘訣。人との強いつながり、感謝、寛大さ、そして意味のある日々の選択が、幸福を育む助けになります。#DailyDuck",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-01",
     "displayDate": "December 1, 2026",
     "slug": "golden-duck",
