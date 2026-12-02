@@ -1,0 +1,30 @@
+{
+  "action": "X_POSTED",
+  "at": "2026-12-02T15:53:34.336700+00:00",
+  "issue_date": "2026-12-02",
+  "x_post_id": "2128155621455257671",
+  "x_post_url": "https://x.com/i/web/status/2128155621455257671",
+  "x_media_id": "2128155619026776064",
+  "image_path": "automation_images/x/2026-12-02-x-card.png",
+  "post_text": "Six centuries of happiness research point to a simple secret: strong relationships, gratitude, generosity, and meaningful everyday choices can help cultivate happiness. #DailyDuck\n\nhttps://www.thedailyduck.ai/ducks/2026-12-02/",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "secondary_language": null,
+    "post_order": [
+      "en",
+      "url"
+    ],
+    "max_weighted_length": 280,
+    "weighted_length": 204
+  },
+  "response": {
+    "data": {
+      "edit_history_tweet_ids": [
+        ""
+      ],
+      "id": "2128155621455257671",
+      "text": "Six centuries of happiness research point to a simple secret: strong relationships, gratitude, generosity, and meaningful everyday choices can help cultivate happiness. #DailyDuck\n\nhttps://t.co/MsLgZ85TYv https://t.co/ofLYjNCygs"
+    }
+  }
+}
