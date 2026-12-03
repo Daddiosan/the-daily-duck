@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-03",
   "generated_at": "2026-12-03T03:30:02.902995+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-03/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 3,
+  "selected_image_concept": {
+    "number": 3,
+    "title_en": "When the Night Sky Looks Back",
+    "concept_en": "A bold poster-like cosmic tableau where the eye-like Milky Way dominates the sky and the small Daily Duck stands below, turning the visual illusion into an instantly memorable encounter between Earth and the cosmos.",
+    "composition_en": "Landscape 16:9 composition with a dramatic upward perspective. Place the duck small but clearly recognizable at the lower center, standing on a simple dark horizon and looking directly toward the enormous eye-like Milky Way filling most of the frame. Make the cosmic eye an abstract arrangement of stars and glowing galactic dust, not a literal creature. Use a clean gradient from near-black blue to luminous violet and pearl, with a warm yellow duck as the sole bright foreground accent. Preserve uncluttered poster energy without any embedded typography.",
+    "generation_prompt_en": "Create one publishable landscape hero image in a bold, clean, modern premium editorial illustration style, 16:9. Use a dramatic upward-looking composition: a small but recognizable friendly yellow Daily Duck mascot stands at the lower center on a simple dark horizon, with orange beak, large dark glossy eyes, small feather tuft, and a warm amazed expression. Make the Milky Way dominate the sky as an abstract, luminous eye-like illusion made from stars and galactic dust, visually suggesting that the night sky is looking back toward Earth. Keep the eye cosmic and metaphorical, not a literal biological object. Use a near-black blue, violet, pearl, and soft-gold palette, crisp silhouette, strong focal point, cinematic scale, and memorable poster energy. No logos, no watermark, no UI, no readable text, no headline, no labels, no extra characters.",
+    "alt_en": "A small friendly yellow duck stands beneath a vast Milky Way that forms an eye-like illusion looking back toward Earth.",
+    "title_ja": "夜空が見つめ返すとき",
+    "concept_ja": "巨大な目のように見える天の川と、その下で見上げる小さなダックを対比させ、宇宙との印象的な出会いとして描くポスター性の高い構図です。",
+    "composition_ja": "横長16:9で、見上げるようなダイナミックな視点にします。画面下中央の暗い地平線に、はっきり認識できる黄色いダックを小さく立たせ、画面の大部分を目のように見える天の川で満たします。星と銀河の塵による抽象的な錯視として表現し、生物の目そのものにはしません。黒に近い青、紫、真珠色、柔らかな金色で、ポスターのような強いスケール感を出します。",
+    "alt_ja": "巨大な目のように見える天の川の下で、小さな黄色いダックが地球を見つめ返す夜空を見上げている。"
+  },
+  "selected_image_number": 3,
+  "selected_title_number": 3,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "THE UNIVERSE LOOKS BACK",
+  "final_selection_reply": "3",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-03T04:06:30.573538+00:00"
 }
