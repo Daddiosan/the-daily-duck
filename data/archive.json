@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-03",
+    "displayDate": "December 3, 2026",
+    "slug": "star-gazer",
+    "title": "STAR GAZER",
+    "duckName": "Star Gazer",
+    "storyTitleEn": "THE UNIVERSE LOOKS BACK",
+    "storyTitleJa": "天の川が地球を見つめ返しているように見える神秘的な錯視",
+    "image": "assets/ducks/2026-12-03-star-gazer.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Star Gazer",
+    "imageAltJa": "Star GazerをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "Astronomy offers a playful visual surprise as a cosmic illusion makes a section of the Milky Way resemble a giant eye gazing toward Earth. This memorable cosmic formation invites viewers to look at the night sky with newfound curiosity and wonder.",
+    "storyJa": "天文学の画像の中に、おちゃめな視覚的サプライズが見つかりました。天の川の一部が、まるで地球をじっと見つめる巨大な目のように見える錯視現象です。この記憶に残る宇宙の造形は、夜空を見上げる私たちに新しい好奇心と驚きを与えてくれます。",
+    "duckEn": "Quack! The universe might just be keeping an eye on us.",
+    "duckJa": "クワッ！宇宙がぼくたちを見守ってくれているのかもね。",
+    "sourceLabel": "ScienceDaily Offbeat",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+    "archiveSummaryEn": "A stunning visual illusion in the Milky Way makes it look as though a giant cosmic eye is staring back at Earth!",
+    "archiveSummaryJa": "天の川の一部がまるで巨大な目のように見え、地球を見つめ返しているかのような驚きの宇宙の錯視です！",
+    "reasonEn": "A stunning visual illusion in the Milky Way makes it look as though a giant cosmic eye is staring back at Earth!",
+    "reasonJa": "天の川の一部がまるで巨大な目のように見え、地球を見つめ返しているかのような驚きの宇宙の錯視です！",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-02",
     "displayDate": "December 2, 2026",
     "slug": "the-happiness-duck",
