@@ -1,0 +1,30 @@
+{
+  "action": "X_POSTED",
+  "at": "2026-12-03T04:08:04.598718+00:00",
+  "issue_date": "2026-12-03",
+  "x_post_id": "2128340465602977925",
+  "x_post_url": "https://x.com/i/web/status/2128340465602977925",
+  "x_media_id": "2128340463535194112",
+  "image_path": "automation_images/x/2026-12-03-x-card.png",
+  "post_text": "A stunning visual illusion in the Milky Way makes it look as though a giant cosmic eye is staring back at Earth!\n\nhttps://www.thedailyduck.ai/ducks/2026-12-03/",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "secondary_language": null,
+    "post_order": [
+      "en",
+      "url"
+    ],
+    "max_weighted_length": 280,
+    "weighted_length": 137
+  },
+  "response": {
+    "data": {
+      "edit_history_tweet_ids": [
+        ""
+      ],
+      "id": "2128340465602977925",
+      "text": "A stunning visual illusion in the Milky Way makes it look as though a giant cosmic eye is staring back at Earth!\n\nhttps://t.co/A7K6iJh24b https://t.co/Nitqya10cA"
+    }
+  }
+}
