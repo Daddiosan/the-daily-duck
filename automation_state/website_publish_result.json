@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2026-12-04T23:21:44.904397+00:00",
+  "issue_date": "2026-12-04",
+  "image": "assets/ducks/2026-12-04-the-grid-guide.png",
+  "page": "ducks/2026-12-04/index.html",
+  "title": "WHERE EVERY SQUARE HAS A STORY",
+  "duck_name": "The Grid Guide",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}

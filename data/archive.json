@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-04",
+    "displayDate": "December 4, 2026",
+    "slug": "the-grid-guide",
+    "title": "THE GRID GUIDE",
+    "duckName": "The Grid Guide",
+    "storyTitleEn": "WHERE EVERY SQUARE HAS A STORY",
+    "storyTitleJa": "グレートプレーンズの見慣れた格子模様が開く、歴史への窓",
+    "image": "assets/ducks/2026-12-04-the-grid-guide.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for The Grid Guide",
+    "imageAltJa": "The Grid GuideをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "The grid stretching across the Great Plains is more than a familiar pattern. It offers a visual doorway into America’s first homestead claim, connecting history, settlement, maps, and the landscapes people live on today.",
+    "storyJa": "グレートプレーンズに広がる格子模様は、見慣れたパターンというだけではありません。それはアメリカ最初のホームステッド請求をめぐる歴史への視覚的な入り口となり、入植や地図、そして今日人々が暮らす景観をつないでいます。",
+    "duckEn": "Sometimes a pattern on the ground is a map to the past.",
+    "duckJa": "地面の模様が、過去への地図になることもあります。",
+    "sourceLabel": "NASA",
+    "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+    "archiveSummaryEn": "The familiar grid across the Great Plains opens a surprising window into America’s first homestead claim—and into the history of settlement, maps, and lived-in landscapes.",
+    "archiveSummaryJa": "グレートプレーンズの見慣れた格子模様が、アメリカ最初のホームステッド請求への意外な窓を開きます。入植、地図、そして人々が暮らす景観の歴史にもつながる話です。",
+    "reasonEn": "The familiar grid across the Great Plains opens a surprising window into America’s first homestead claim—and into the history of settlement, maps, and lived-in landscapes.",
+    "reasonJa": "グレートプレーンズの見慣れた格子模様が、アメリカ最初のホームステッド請求への意外な窓を開きます。入植、地図、そして人々が暮らす景観の歴史にもつながる話です。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-03",
     "displayDate": "December 3, 2026",
     "slug": "star-gazer",
