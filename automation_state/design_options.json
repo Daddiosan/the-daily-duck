@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-04",
   "generated_at": "2026-12-04T03:11:55.874571+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-04/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 3,
+  "selected_image_concept": {
+    "number": 3,
+    "title_en": "The Explorer and the Grid Map",
+    "concept_en": "An intimate workspace visual with the yellow duck mascot reviewing a rolled-out map of land grid plots illuminated by a warm lamp.",
+    "composition_en": "Centered horizontal composition. The friendly yellow duck sits comfortably at a clean oak desk, examining a neatly drawn vintage style map depicting square grid land claims. Sunlight streams softly through a window onto the desk, highlighting the geometric map details.",
+    "generation_prompt_en": "Warm visual editorial illustration of the cute yellow duck mascot with shiny black eyes, orange beak, and a cheerful expression sitting at a wooden desk. The duck is curiously inspecting a detailed parchment map showing a geometric grid layout of farm plots. Gentle natural light from a side window, clean modern aesthetic, cozy and thoughtful atmosphere, no text, no watermarks, landscape hero shot.",
+    "alt_en": "The yellow duck mascot sitting at a wooden desk, curiously studying a parchment map of square land plots in bright soft light.",
+    "title_ja": "地図の探検家と格子模様の地図",
+    "concept_ja": "木製のデスクで、区画分けされた土地の格子地図を興味深そうに眺めるアヒルのマスコット。",
+    "composition_ja": "中央寄りの横長構図。清々しい自然光が差し込む木製デスクに座ったアヒルが、整然と区画整理された地図を熱心に調べている温かい室内風景。",
+    "alt_ja": "木製の机に座り、区画整理された土地の地図を熱心に見つめる黄色いアヒルのマスコット。"
+  },
+  "selected_image_number": 3,
+  "selected_title_number": 3,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "WHERE EVERY SQUARE HAS A STORY",
+  "final_selection_reply": "3",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-04T23:21:24.909204+00:00"
 }
