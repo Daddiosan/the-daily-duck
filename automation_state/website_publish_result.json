@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2026-12-05T13:44:30.432006+00:00",
+  "issue_date": "2026-12-05",
+  "image": "assets/ducks/2026-12-05-ladder-duck.png",
+  "page": "ducks/2026-12-05/index.html",
+  "title": "WADDLE THEY THINK OF NEXT?",
+  "duck_name": "Ladder Duck",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}
