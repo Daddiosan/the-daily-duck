@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-05",
   "generated_at": "2026-12-05T11:17:07.346715+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-05/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 1,
+  "selected_image_concept": {
+    "number": 1,
+    "title_en": "The Living Ladder in Action",
+    "concept_en": "Two majestic gorillas working together to form a living stepping-ladder near an enclosure boundary, while the cute yellow duck mascot observes in awe.",
+    "composition_en": "Wide landscape editorial illustration. On the left side, one gorilla bends down sturdily while the second gorilla steps onto its back to comfortably reach over a sleek wooden post perimeter fence. On the right foreground, the iconic yellow duck mascot with dark glossy eyes and an orange beak watches with a delighted, impressed expression. Lush greenery and warm natural sunlight fill the background.",
+    "generation_prompt_en": "A warm cinematic editorial digital illustration in landscape orientation. Two peaceful gorillas demonstrate clever teamwork, with one leaning down to let the other step onto its shoulders near a sleek wooden park fence line. In the front right corner, a cute bright yellow duck mascot with an orange beak, dark glossy eyes, and a small feather tuft looks on with an adorable surprised expression. Bright soft daylight, vibrant green jungle background, highly detailed editorial art style, clean composition, no text, no logos.",
+    "alt_en": "Editorial illustration of two gorillas forming a living ladder near a fence while a friendly yellow duck mascot watches in awe.",
+    "title_ja": "生きたはしごの協力シーン",
+    "concept_ja": "柵の近くで2頭のゴリラが互いに協力して生きたはしごを作る様子を、アヒルのマスコットが見守る構図。",
+    "composition_ja": "横長の編集用イラスト。左側にしっかりと屈むゴリラと、その背中に足をかけて柵の上へ手を伸ばすもう1頭のゴリラ。右前方に大きな黒い瞳とオレンジのくちばしを持つ黄色いアヒルのマスコットが感心した表情で見つめています。背景には温かい光と豊かな緑が広がります。",
+    "alt_ja": "ゴリラ2頭が生きたはしごを作る様子を黄色いアヒルのマスコットが見守るイラスト。"
+  },
+  "selected_image_number": 1,
+  "selected_title_number": 1,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "WADDLE THEY THINK OF NEXT?",
+  "final_selection_reply": "1",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-05T13:44:07.933860+00:00"
 }
