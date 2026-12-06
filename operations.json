@@ -1,7 +1,5 @@
 {
-  "first_seen": {
-    "The Daily Duck Automation": "2026-12-05T22:44:06.955395+00:00"
-  },
+  "first_seen": {},
   "last_send_at": "2026-12-05T22:44:06.955395+00:00",
   "paused_at": null,
   "send_count": 1,
