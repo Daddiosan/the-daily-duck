@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-06",
   "generated_at": "2026-12-06T08:43:10.065612+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-06/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 1,
+  "selected_image_concept": {
+    "number": 1,
+    "title_en": "Archaeology Workstation Inspection",
+    "concept_en": "The yellow duck mascot acts as a meticulous archaeologist, carefully inspecting a miniature carved ivory bird sculpture on a brightly lit modern research workbench.",
+    "composition_en": "Landscape hero composition. A close-up focus on a bright wooden laboratory table. On the right, the friendly yellow duck mascot with glossy dark eyes and orange beak leans in with soft curiosity, holding a small magnifying lens. On a soft black velvet pad in the center rests a tiny, exquisite 2-centimeter carved bird figure. Fine dust brushes and precision calipers are neatly arranged in the soft-focus background.",
+    "generation_prompt_en": "A clean modern landscape editorial photo featuring a adorable yellow duck mascot with an orange beak, big dark glossy eyes, and a small head feather tuft. The duck is acting as an archaeologist at a brightly lit wooden workbench, holding a magnifying glass to inspect a tiny 2-centimeter carved ivory bird sculpture resting on a black velvet cloth. Precision tools and soft lighting in the background, warm charming feel, high-end editorial photography.",
+    "alt_en": "The Daily Duck mascot looking through a magnifying glass at a tiny ancient carved ivory bird on an archaeology workbench.",
+    "title_ja": "考古学ワークステーションでの観察",
+    "concept_ja": "黄色いアヒルのマスコットが細やかな考古学者となり、明るく照らされた現代の研究用作業台でマンモス象牙の小さな鳥の彫刻を観察しています。",
+    "composition_ja": "横長のヒーロー構図。明るい木製の作業台に焦点を当てた近接ショット。右側ではつぶらな瞳の黄色いアヒルがルーペを持ち、中央の黒いベルベットの上に置かれたわずか2センチの精巧な象牙の鳥の彫刻を興味深そうに覗き込んでいます。背景にはブラシなどの工具が柔らかくボケて配置されています。",
+    "alt_ja": "考古学の作業台で、ルーペを使って象牙でできた小さな古代の鳥の彫刻を観察するザ・デイリー・ダックのマスコット。"
+  },
+  "selected_image_number": 1,
+  "selected_title_number": 1,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "QUACK TO THE PAST!",
+  "final_selection_reply": "1",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-06T09:02:57.566039+00:00"
 }
