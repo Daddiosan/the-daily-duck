@@ -1,0 +1,30 @@
+{
+  "action": "X_POSTED",
+  "at": "2026-12-07T10:29:34.487192+00:00",
+  "issue_date": "2026-12-07",
+  "x_post_id": "2129886024163848316",
+  "x_post_url": "https://x.com/i/web/status/2129886024163848316",
+  "x_media_id": "2129886021756317696",
+  "image_path": "automation_images/x/2026-12-07-x-card.png",
+  "post_text": "Scientists discovered fish from the 1800s still swimming in an American river! A wonderful reminder of nature's resilience.\n\nhttps://www.thedailyduck.ai/ducks/2026-12-07/",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "secondary_language": null,
+    "post_order": [
+      "en",
+      "url"
+    ],
+    "max_weighted_length": 280,
+    "weighted_length": 148
+  },
+  "response": {
+    "data": {
+      "edit_history_tweet_ids": [
+        ""
+      ],
+      "id": "2129886024163848316",
+      "text": "Scientists discovered fish from the 1800s still swimming in an American river! A wonderful reminder of nature's resilience.\n\nhttps://t.co/70weeHcYaE https://t.co/wqDJkSSzaO"
+    }
+  }
+}
