@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-07",
+    "displayDate": "December 7, 2026",
+    "slug": "century-swimmer-duck",
+    "title": "CENTURY SWIMMER DUCK",
+    "duckName": "Century Swimmer Duck",
+    "storyTitleEn": "BILL-IEVE IT: SWIMMING SINCE THE 1800s!",
+    "storyTitleJa": "アメリカの川で1800年代から生き続ける魚を研究者が発見",
+    "image": "assets/ducks/2026-12-07-century-swimmer-duck.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Century Swimmer Duck",
+    "imageAltJa": "Century Swimmer DuckをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "Scientists have made a remarkable discovery in an American river: fish alive today from a lineage dating back to the 1800s. These incredible survivors offer a surprising and uplifting glimpse into natural resilience, reminding us of the wonders still swimming under the surface.",
+    "storyJa": "研究者たちがアメリカの川で驚くべき発見をしました。1800年代から生き続ける系統の魚が今も泳いでいることが確認されたのです。この素晴らしい生き残りたちは自然の生命力を感じさせ、水面下に眠る奇跡を思い出させてくれます。",
+    "duckEn": "Swimming strong since the 1800s!",
+    "duckJa": "1800年代から元気いっぱいに泳いでいるよ！",
+    "sourceLabel": "ScienceDaily Offbeat",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+    "archiveSummaryEn": "Scientists discovered fish from the 1800s still swimming in an American river! A wonderful reminder of nature's resilience.",
+    "archiveSummaryJa": "アメリカの川で1800年代から生き続ける魚が発見されました！自然の力強さを感じさせる嬉しいニュースです。",
+    "reasonEn": "Scientists discovered fish from the 1800s still swimming in an American river! A wonderful reminder of nature's resilience.",
+    "reasonJa": "アメリカの川で1800年代から生き続ける魚が発見されました！自然の力強さを感じさせる嬉しいニュースです。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-06",
     "displayDate": "December 6, 2026",
     "slug": "ivory-carver",
