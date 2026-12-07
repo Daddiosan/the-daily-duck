@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-07",
   "generated_at": "2026-12-07T09:42:57.515583+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-07/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 1,
+  "selected_image_concept": {
+    "number": 1,
+    "title_en": "Underwater River Encounter",
+    "concept_en": "The iconic yellow duck swims under the clear surface of a sunlit American river, observing an ancient fish lineage swimming peacefully alongside it.",
+    "composition_en": "Landscape 16:9 framing. Wide underwater shot in crystal-clear river water. Sunlight streams down from above, creating golden rays. On the left, the friendly yellow duck with glossy dark eyes, orange beak, and head feather tuft swims curiously. On the right, a majestic, ancient river fish swims gracefully near a pebbled riverbed surrounded by aquatic plants.",
+    "generation_prompt_en": "Clean modern digital editorial illustration, 16:9 landscape aspect ratio. An underwater scene in a crystal-clear sunlit American river. On the left, a friendly bright yellow duck with an orange beak, large glossy dark eyes, and a small feather tuft on its head swims gracefully underwater. On the right, a large ancient fish swims peacefully near a colorful smooth pebble riverbed with lush aquatic green plants. Sunbeams pierce through the blue-green water. Warm, charming, high-end magazine cover style, vivid colors, no text, no logos.",
+    "alt_en": "Illustration of the friendly yellow duck swimming underwater in a sunny river next to an ancient fish.",
+    "title_ja": "川の中での出会い",
+    "concept_ja": "太陽の光が差し込む美しい川の中で、アヒルくんが1800年代から生き続ける魚と出遭う水中シーン。",
+    "composition_ja": "16:9横長構図。透明度の高い水中のワイドショット。左側に好奇心いっぱいに泳ぐアヒルくん、右側に川底の小石や水草の近くを優雅に泳ぐ古代魚が配置され、上部から光の束が差し込みます。",
+    "alt_ja": "太陽光が差し込む川の中で、古代魚の隣を水中に潜って泳ぐ黄色いアヒルくんのイラスト"
+  },
+  "selected_image_number": 1,
+  "selected_title_number": 1,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "BILL-IEVE IT: SWIMMING SINCE THE 1800s!",
+  "final_selection_reply": "1",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-07T10:28:30.839956+00:00"
 }
