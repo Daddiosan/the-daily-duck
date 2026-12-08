@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-08",
   "generated_at": "2026-12-08T12:07:42.783451+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-08/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 1,
+  "selected_image_concept": {
+    "number": 1,
+    "title_en": "Lunar Greenhouse Sprout",
+    "concept_en": "The yellow duck mascot stands inside a futuristic dome greenhouse on the Moon, admiring a vibrant potato plant growing in lunar soil with Earth visible in the background sky.",
+    "composition_en": "Wide landscape view inside a glass lunar greenhouse. A friendly yellow duck mascot with glossy dark eyes, orange beak, and small feather tuft gently gazes at a green potato shoot rising out of fine gray lunar soil. Bright, clean, editorial lighting with Earth visible through the dome window.",
+    "generation_prompt_en": "Editorial landscape shot of a charming yellow duck mascot with dark glossy eyes, an orange beak, and a small feather tuft on top, standing inside a sleek futuristic lunar greenhouse. The duck is admiring a healthy green potato sprout growing out of fine gray moon soil in a clean planter. Soft golden light fills the glass dome room, with the starry cosmos and planet Earth visible outside the window. Premium visual quality, warm, clean visual style, 8k resolution, centered subject, high detail, no text, no watermark.",
+    "alt_en": "A friendly yellow duck mascot admiring a leafy green potato plant growing out of gray moon soil inside a sleek glass lunar dome.",
+    "title_ja": "月面温室の芽生え",
+    "concept_ja": "月面の近未来的なドーム温室の中で、地球を背景に、月の土から育つ活き活きとしたジャガイモの芽を見つめる黄色いアヒルのマスコット。",
+    "composition_ja": "横長構図。ガラス張りの月面ドーム温室の内部で、ツヤのある黒目とオレンジのくちばし、頭の小さな毛束が特徴の愛らしいアヒルが、グレーの月面土壌から伸びる緑のジャガイモの芽をやさしく見守っています。窓の外には月面のクレーターと青い地球が広がっています。",
+    "alt_ja": "ガラス張りの月面ドーム内で、グレーの月の土から育つ緑豊かなジャガイモの芽を嬉しそうに観察するアヒルのマスコット。"
+  },
+  "selected_image_number": 1,
+  "selected_title_number": 1,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "ONE SMALL SPROUT FOR DUCK-KIND!",
+  "final_selection_reply": "1",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-08T12:31:46.543874+00:00"
 }
