@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-08",
+    "displayDate": "December 8, 2026",
+    "slug": "moon-spud",
+    "title": "MOON SPUD",
+    "duckName": "Moon Spud",
+    "storyTitleEn": "ONE SMALL SPROUT FOR DUCK-KIND!",
+    "storyTitleJa": "月の土を再現した土壌でジャガイモの栽培に成功",
+    "image": "assets/ducks/2026-12-08-moon-spud.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Moon Spud",
+    "imageAltJa": "Moon SpudをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "A small step for potatoes, and a delightful step for space farming: scientists have grown potatoes in simulated Moon soil, with remarkable results. The experiment brings a sci-fi image to life and offers an encouraging glimpse of what growing food beyond Earth might one day look like.",
+    "storyJa": "ジャガイモにとっての小さな一歩、そして宇宙農業にとっての楽しい一歩です。科学者たちは、月の土を再現した土壌でジャガイモを育て、目覚ましい結果を得ました。SFに登場するような光景が現実になり、いつか地球の外で食料を育てる未来を思わせる、心強い実験となっています。",
+    "duckEn": "One small sprout for potatoes, one giant leap for snack possibilities.",
+    "duckJa": "ジャガイモにとっては小さな芽、スナックの可能性にとっては大きな一歩。",
+    "sourceLabel": "ScienceDaily Technology",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+    "archiveSummaryEn": "Potatoes have been grown in simulated Moon soil—with remarkable results. Space farming just became a little more deliciously real.",
+    "archiveSummaryJa": "月の土を再現した土壌で、ジャガイモの栽培に成功。宇宙農業が、少しおいしそうな現実になりました。",
+    "reasonEn": "Potatoes have been grown in simulated Moon soil—with remarkable results. Space farming just became a little more deliciously real.",
+    "reasonJa": "月の土を再現した土壌で、ジャガイモの栽培に成功。宇宙農業が、少しおいしそうな現実になりました。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-07",
     "displayDate": "December 7, 2026",
     "slug": "century-swimmer-duck",

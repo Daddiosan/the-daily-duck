@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2026-12-08T12:32:10.847854+00:00",
+  "issue_date": "2026-12-08",
+  "image": "assets/ducks/2026-12-08-moon-spud.png",
+  "page": "ducks/2026-12-08/index.html",
+  "title": "ONE SMALL SPROUT FOR DUCK-KIND!",
+  "duck_name": "Moon Spud",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}
