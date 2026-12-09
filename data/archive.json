@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "slug": "centenarian-duck",
+    "title": "CENTENARIAN DUCK",
+    "duckName": "Centenarian Duck",
+    "storyTitleEn": "AGE IS JUST A VILLAGE NUMBER",
+    "storyTitleJa": "100歳まで生きる秘密を秘めたイタリアの小さな村",
+    "image": "assets/ducks/2026-12-09-centenarian-duck.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Centenarian Duck",
+    "imageAltJa": "Centenarian DuckをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "A tiny village in Sardinia, Italy, is captivating researchers as it may hold the secrets to extraordinary longevity and reaching the age of 100. The village offers an inspiring look into healthy aging and community life.",
+    "storyJa": "イタリアのサルデーニャ島にある小さな村が、100歳まで生きる驚異的な長寿の秘密を秘めている可能性があるとして研究者たちの注目を集めています。健康的な老いと地域社会の暮らしに希望を与えるエピソードです。",
+    "duckEn": "Quack! Quack! Here is to a long and happy life!",
+    "duckJa": "クワッ！クワッ！長生きで幸せな人生に乾杯！",
+    "sourceLabel": "ScienceDaily Society",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129061056.htm",
+    "archiveSummaryEn": "A tiny Italian village in Sardinia may hold the secrets to living to 100!",
+    "archiveSummaryJa": "イタリア・サルデーニャ島の小さな村に、100歳まで生きる秘密が隠されているかもしれません！",
+    "reasonEn": "A tiny Italian village in Sardinia may hold the secrets to living to 100!",
+    "reasonJa": "イタリア・サルデーニャ島の小さな村に、100歳まで生きる秘密が隠されているかもしれません！",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-08",
     "displayDate": "December 8, 2026",
     "slug": "moon-spud",
