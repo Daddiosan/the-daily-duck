@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-09",
   "generated_at": "2026-12-09T08:45:48.106446+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-09/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 2,
+  "selected_image_concept": {
+    "number": 2,
+    "title_en": "Sunlit Cobblestone Walk of Vitality",
+    "concept_en": "The yellow duck cheerfully strolls up a winding, sun-drenched cobblestone hillside street in a picturesque Sardinian village, symbolizing active lifestyle and daily movement.",
+    "composition_en": "Low-angle medium-wide landscape shot emphasizing the steep, picturesque cobblestone alleyway rising through terracotta-roofed stone cottages under a crisp blue sky. The duck walks proudly in the lower third with a happy expression.",
+    "generation_prompt_en": "Charming editorial photo of a friendly yellow duck mascot with an orange beak and tiny head feather tuft walking energetically up a scenic cobblestone alley in a quiet, sunny Italian hillside village. Ancient stone houses with terracotta roof tiles, colorful potted geraniums, and rustic wooden shutters line the path. Warm Mediterranean sunshine casts soft shadows. Landscape ratio hero image, vibrant yet natural color grading, high detail, no text, no logos.",
+    "alt_en": "A yellow duck mascot cheerfully walking up a sunny cobblestone street in a historic hillside Italian village.",
+    "title_ja": "陽の当たる石畳と健やかな歩み",
+    "concept_ja": "日当たりの良いサルデーニャの丘の村の石畳を元気いっぱいに歩くダック。アクティブな暮らしと日常の運動を象徴するビジュアル。",
+    "composition_ja": "ローアングルの横長構図。赤瓦の屋根と石造りの家々が並ぶ坂道を背景に、手前で楽しそうに散歩するダックを印象的に配置。",
+    "alt_ja": "歴史あるイタリアの丘の村で、陽の当たる石畳の坂道を元気に歩く黄色のダック。"
+  },
+  "selected_image_number": 2,
+  "selected_title_number": 2,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "AGE IS JUST A VILLAGE NUMBER",
+  "final_selection_reply": "2",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-09T20:10:04.730685+00:00"
 }
