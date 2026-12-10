@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-10",
   "generated_at": "2026-12-10T10:56:22.449290+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-10/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 3,
+  "selected_image_concept": {
+    "number": 3,
+    "title_en": "Floating Digital Expressions",
+    "concept_en": "The duck mascot sits comfortably in a modern room as glowing, translucent emoticon speech bubbles float gently in the surrounding air.",
+    "composition_en": "A charming contemporary living room setting. The cute yellow duck mascot looks up with a delighted expression at colorful, glowing bubble symbols floating softly around it, each featuring simple smiley face forms in a surreal, warm digital atmosphere.",
+    "generation_prompt_en": "Vibrant editorial visual render, landscape perspective. A recognizable friendly yellow duck mascot with smooth yellow feathers, bright orange beak, big glossy dark eyes, and a small feather tuft, resting in a minimalist modern room. Around the duck float glowing soft pastel bubbles containing simple emoticon face shapes. Warm cozy atmosphere, soft studio light render, depth of field, clean design, no readable text, no watermarks.",
+    "alt_en": "The yellow duck mascot watching glowing emoticon bubbles float in a cozy minimalist room.",
+    "title_ja": "浮かぶデジタル表情",
+    "concept_ja": "モダンな室内でアヒルのマスコットが、周りに浮かぶ光る絵文字バブルを楽しそうに見上げる幻想的で洗練されたビジュアルコンセプト。",
+    "composition_ja": "洗練されたリビングルーム。黄色いアヒルが寛ぎながら、空気中に優しく浮かぶ様々なパステルカラーの表情文字バブルをワクワクした表情で見上げています。",
+    "alt_ja": "居心地の良い部屋で光る絵文字のバブルが浮かぶ様子を見上げる黄色いアヒルのマスコット。"
+  },
+  "selected_image_number": 3,
+  "selected_title_number": 3,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "THE GREAT SMILEY DEBATE IS FINALLY SOLVED!",
+  "final_selection_reply": "3",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-10T15:09:44.899997+00:00"
 }
