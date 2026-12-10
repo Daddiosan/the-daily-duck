@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-10",
+    "displayDate": "December 10, 2026",
+    "slug": "emoticon-answer",
+    "title": "EMOTICON ANSWER",
+    "duckName": "Emoticon Answer",
+    "storyTitleEn": "THE GREAT SMILEY DEBATE IS FINALLY SOLVED!",
+    "storyTitleJa": "科学が解明した「効果的な絵文字」の秘密",
+    "image": "assets/ducks/2026-12-10-emoticon-answer.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Emoticon Answer",
+    "imageAltJa": "Emoticon AnswerをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "Whether you use a nose or not in your text emoticons might actually matter more than you think. Researchers have studied what makes these familiar digital expressions most effective, solving a playful everyday debate about how we communicate emotion online.",
+    "storyJa": "テキストによる絵文字に「鼻」を付けるかどうかは、思いのほか重要な役割を果たしているのかもしれません。研究者たちが日常的な表情文字の効果を調べることで、オンラインで感情を伝える際の身近で楽しい疑問に答えを出しました。",
+    "duckEn": "Nose or no nose, that is the question!",
+    "duckJa": "鼻の有無、それが問題ですね！",
+    "sourceLabel": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-nose-science-effective-emoticons.html",
+    "archiveSummaryEn": "Nose or no nose? Science has explored what makes text emoticons most effective in digital communication!",
+    "archiveSummaryJa": "鼻は有るべきか無いべきか？デジタル上の絵文字をより効果的にする要素を科学が解明しました！",
+    "reasonEn": "Nose or no nose? Science has explored what makes text emoticons most effective in digital communication!",
+    "reasonJa": "鼻は有るべきか無いべきか？デジタル上の絵文字をより効果的にする要素を科学が解明しました！",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-09",
     "displayDate": "December 9, 2026",
     "slug": "centenarian-duck",

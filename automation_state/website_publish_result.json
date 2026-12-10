@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2026-12-10T15:10:31.610907+00:00",
+  "issue_date": "2026-12-10",
+  "image": "assets/ducks/2026-12-10-emoticon-answer.png",
+  "page": "ducks/2026-12-10/index.html",
+  "title": "THE GREAT SMILEY DEBATE IS FINALLY SOLVED!",
+  "duck_name": "Emoticon Answer",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}
