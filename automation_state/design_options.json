@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-11",
   "generated_at": "2026-12-11T16:31:49.484951+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-11/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 3,
+  "selected_image_concept": {
+    "number": 3,
+    "title_en": "The Bedtime Clock Collection",
+    "concept_en": "The duck mascot surrounded by a whimsical collection of vintage hourglasses and clocks, choosing to cozy up under a quilt instead of watching time.",
+    "composition_en": "Wide visual composition. The yellow duck mascot is tucked beneath a warm patterned duvet, turning its head away from a nightstand overflowing with retro brass alarm clocks and hourglasses, conveying the peaceful feeling of ignoring the clock.",
+    "generation_prompt_en": "Wide landscape editorial image featuring the friendly yellow duck mascot tucked under a cozy blanket in a cute wooden bed. On the nightstand beside it, several antique brass alarm clocks and hourglasses rest softly out of focus. Warm golden nightlight glowing softly, relaxing and humorous bedroom mood, clean modern 3D illustration style, high details, no text, no watermarks.",
+    "alt_en": "The yellow duck mascot wrapped in a cozy blanket on a bed beside retro alarm clocks.",
+    "title_ja": "時計を気にしないおやすみタイム",
+    "concept_ja": "枕元に並ぶ古風な目覚まし時計や砂時計を気にせず、布団にくるまってリラックスするアヒル。",
+    "composition_ja": "横長構図。暖かな掛け布団に包まれ、ベッドサイドの時計群から目をそらして安らぐ黄色いアヒル。温かい間接照明。",
+    "alt_ja": "布団に包まり、枕元の目覚まし時計を気にせず眠りにつく黄色いアヒル。"
+  },
+  "selected_image_number": 3,
+  "selected_title_number": 3,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "THE 3,000-YEAR BEDTIME STORY",
+  "final_selection_reply": "3",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-11T16:42:15.475621+00:00"
 }
