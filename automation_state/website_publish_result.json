@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2026-12-11T16:42:42.871838+00:00",
+  "issue_date": "2026-12-11",
+  "image": "assets/ducks/2026-12-11-sleepy-duck.png",
+  "page": "ducks/2026-12-11/index.html",
+  "title": "THE 3,000-YEAR BEDTIME STORY",
+  "duck_name": "Sleepy Duck",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}

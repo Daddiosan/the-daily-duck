@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-11",
+    "displayDate": "December 11, 2026",
+    "slug": "sleepy-duck",
+    "title": "SLEEPY DUCK",
+    "duckName": "Sleepy Duck",
+    "storyTitleEn": "THE 3,000-YEAR BEDTIME STORY",
+    "storyTitleJa": "完璧な睡眠へのこだわりが夜更かしの原因かも？",
+    "image": "assets/ducks/2026-12-11-sleepy-duck.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Sleepy Duck",
+    "imageAltJa": "Sleepy DuckをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "If you have ever tossed and turned in bed, you are in good company. A look through 3,000 years of historical sleep remedies reveals that humans have spent millennia obsessing over a good night's rest. Sometimes, simply relaxing our pursuit of perfection is the best way to fall asleep.",
+    "storyJa": "ベッドの中で寝返りを打って眠れない夜があっても、心配いりません。3000年に及ぶ歴史的な睡眠の対処法を振り返ると、人間は何千年もの間、快適な眠りを追求してきたことが分かります。完璧な睡眠を求めすぎずリラックスすることが、良い眠りへの一番の近道かもしれません。",
+    "duckEn": "A good nap comes naturally when you stop worrying!",
+    "duckJa": "心配するのをやめれば、ぐっすり眠れるよ！",
+    "sourceLabel": "ScienceDaily Society",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+    "archiveSummaryEn": "Struggling to sleep? Humans have spent 3,000 years obsessing over sleep remedies. Relaxing our search for perfect sleep might just be the key!",
+    "archiveSummaryJa": "眠れなくて悩んだことはありますか？人類は3000年も前から睡眠の対処法に悩んできました。完璧を求めすぎずにリラックスすることが大切ですね。",
+    "reasonEn": "Struggling to sleep? Humans have spent 3,000 years obsessing over sleep remedies. Relaxing our search for perfect sleep might just be the key!",
+    "reasonJa": "眠れなくて悩んだことはありますか？人類は3000年も前から睡眠の対処法に悩んできました。完璧を求めすぎずにリラックスすることが大切ですね。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-10",
     "displayDate": "December 10, 2026",
     "slug": "emoticon-answer",
