@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-12",
   "generated_at": "2026-12-12T17:21:07.241233+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-12/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 2,
+  "selected_image_concept": {
+    "number": 2,
+    "title_en": "Welcome to the Nesting Ground",
+    "concept_en": "The mascot sits peacefully among tropical coastal flora on a Hawaiian island sanctuary, watching the famous wild bird touch down softly.",
+    "composition_en": "Eye-level landscape framing of the yellow duck sitting comfortably amidst green coastal grasses and island blossoms, welcoming the wild sea bird as it lands on the sanctuary ground with the ocean visible behind.",
+    "generation_prompt_en": "A warm and charming 3D digital illustration featuring the friendly yellow duck mascot with an orange beak sitting comfortably in a lush green Hawaiian coastal sanctuary surrounded by subtle tropical flowers. A magnificent wild seabird lands gently on the green grass nearby under bright sunlight, with the blue ocean visible in the background. Peaceful atmosphere, clean editorial style, landscape ratio, no text, no logo.",
+    "alt_en": "The Daily Duck mascot resting in a Hawaiian coastal meadow as a wild seabird touches down.",
+    "title_ja": "営巣地へのあたたかな帰還",
+    "concept_ja": "ハワイの保護区の豊かな緑の中で、アヒルのマスコットが舞い降りる野生の鳥を穏やかに迎えるビジュアル概念。",
+    "composition_ja": "沿岸の草花に囲まれた視線高さの横長構図。アヒルのマスコットが緑の草地に優しく着陸する鳥をあたたかく見守っています。",
+    "alt_ja": "ハワイの沿岸草原で、着陸する野生の鳥を穏やかに見つめるアヒルのマスコット。"
+  },
+  "selected_image_number": 2,
+  "selected_title_number": 2,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "MANY HAPPY RETURNS FOR WISDOM",
+  "final_selection_reply": "2",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-12T17:33:58.974258+00:00"
 }
