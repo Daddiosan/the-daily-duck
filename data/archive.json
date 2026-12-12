@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-12",
+    "displayDate": "December 12, 2026",
+    "slug": "wisdom-duck",
+    "title": "WISDOM DUCK",
+    "duckName": "Wisdom Duck",
+    "storyTitleEn": "MANY HAPPY RETURNS FOR WISDOM",
+    "storyTitleJa": "世界最高齢とみられる野生の鳥「ウィズダム」、ハワイの島で再確認される",
+    "image": "assets/ducks/2026-12-12-wisdom-duck.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Wisdom Duck",
+    "imageAltJa": "Wisdom DuckをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "A biologist has spotted Wisdom, believed to be the world's oldest wild bird, on a Hawaiian island. Her return to her nesting grounds continues to inspire wonder and celebrate the enduring strength of wildlife.",
+    "storyJa": "生物学者により、世界最高齢の野生の鳥とされる「ウィズダム」がハワイの島で発見されました。営巣地への帰還は、自然の力強さと感動を私たちに届けてくれます。",
+    "duckEn": "Quack! Wisdom is back and soaring high!",
+    "duckJa": "クワッ！ウィズダムが戻ってきて元気に飛んでいるよ！",
+    "sourceLabel": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-wisdom-believed-world-oldest-wild.html",
+    "archiveSummaryEn": "Wisdom, believed to be the world's oldest wild bird, has been spotted by a biologist on a Hawaiian island!",
+    "archiveSummaryJa": "世界最高齢とされる野生の鳥「ウィズダム」が、ハワイの島で生物学者によって目撃されました！",
+    "reasonEn": "Wisdom, believed to be the world's oldest wild bird, has been spotted by a biologist on a Hawaiian island!",
+    "reasonJa": "世界最高齢とされる野生の鳥「ウィズダム」が、ハワイの島で生物学者によって目撃されました！",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-11",
     "displayDate": "December 11, 2026",
     "slug": "sleepy-duck",

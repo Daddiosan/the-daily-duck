@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2026-12-12T17:34:22.640179+00:00",
+  "issue_date": "2026-12-12",
+  "image": "assets/ducks/2026-12-12-wisdom-duck.png",
+  "page": "ducks/2026-12-12/index.html",
+  "title": "MANY HAPPY RETURNS FOR WISDOM",
+  "duck_name": "Wisdom Duck",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}
