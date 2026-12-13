@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-13",
+    "displayDate": "December 13, 2026",
+    "slug": "the-secret-keeper-lock",
+    "title": "THE SECRET-KEEPER LOCK",
+    "duckName": "The Secret-Keeper Lock",
+    "storyTitleEn": "NO LONGER UNDER LOCK AND KEY!",
+    "storyTitleJa": "400年前の難破船の錠前、ついに秘密を明かす",
+    "image": "assets/ducks/2026-12-13-the-secret-keeper-lock.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for The Secret-Keeper Lock",
+    "imageAltJa": "The Secret-Keeper LockをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "A 400-year-old lock from a shipwreck has finally given up its secret. Scientists cracked its code, bringing a centuries-old mystery into the present. It is the kind of discovery that makes history feel like a treasure hunt—and proves that even a small object can hold a very long story.",
+    "storyJa": "難破船から見つかった400年前の錠前が、ついに秘密を明かしました。科学者たちがその暗号を解き、何世紀も続いていた謎を現代によみがえらせたのです。歴史がまるで宝探しのように感じられる発見です。小さな物にも、とても長い物語が秘められていることを教えてくれます。",
+    "duckEn": "A tiny lock, a very long wait, and one satisfying reveal.",
+    "duckJa": "小さな錠前、長い待ち時間、そして納得のいく謎解きです。",
+    "sourceLabel": "ScienceDaily Offbeat",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+    "archiveSummaryEn": "Scientists have cracked the secret code of a 400-year-old shipwreck lock. Sometimes history keeps its best surprises behind a very small door. #History #Discovery",
+    "archiveSummaryJa": "科学者たちが、400年前の難破船の錠前に隠された暗号を解きました。歴史は、とても小さな扉の向こうに最高の驚きをしまっていることがあります。#歴史 #発見",
+    "reasonEn": "Scientists have cracked the secret code of a 400-year-old shipwreck lock. Sometimes history keeps its best surprises behind a very small door. #History #Discovery",
+    "reasonJa": "科学者たちが、400年前の難破船の錠前に隠された暗号を解きました。歴史は、とても小さな扉の向こうに最高の驚きをしまっていることがあります。#歴史 #発見",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-12",
     "displayDate": "December 12, 2026",
     "slug": "wisdom-duck",
