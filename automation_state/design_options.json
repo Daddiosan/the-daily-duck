@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-13",
   "generated_at": "2026-12-13T09:30:08.180531+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-13/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 2,
+  "selected_image_concept": {
+    "number": 2,
+    "title_en": "Deep Sea Discovery",
+    "concept_en": "The yellow duck wearing vintage brass diving goggles under clear turquoise ocean waters, discovering the ancient lock attached to a barnacle-covered sea chest on the seabed.",
+    "composition_en": "Horizontal landscape composition. In crystal-clear sunlit ocean waters, the recognizable yellow duck mascot with glossy eyes and an orange beak wears tiny vintage brass diving goggles. It glides near a coral-encrusted wooden sea chest on the sandy ocean floor. An ornate 400-year-old lock on the chest catches a golden sunbeam filtering through the water. Vibrant underwater lighting, warm adventurous atmosphere.",
+    "generation_prompt_en": "A vibrant landscape editorial image set underwater in crystal-clear blue ocean water. A friendly cute yellow duck mascot with big glossy eyes, orange beak, feather tuft, and tiny vintage brass diving goggles floats near the seabed. Beside the duck is an ancient sea-weathered wooden trunk featuring a prominent 400-year-old iron shipwreck lock encrusted with coral and barnacles. Sunbeams pierce through the turquoise ocean surface illuminating the lock. High visual quality, clean background, horizontal 16:9 composition, no text, no watermark.",
+    "alt_en": "A yellow duck mascot underwater in diving goggles finding an old shipwreck lock on a seabed chest.",
+    "title_ja": "海底での秘宝発見",
+    "concept_ja": "澄み切った海の中で、ゴーグルをつけたアヒルがサンゴのついた古びた木箱と400年前の錠前を発見するファンタジックな水中コンセプト。",
+    "composition_ja": "横長構図。エメラルドグリーンの透き通る海底で、可愛い黄色のアヒルが小さな真鍮のゴーグルをつけて泳ぎ、海底の沈没船の木箱に取り付けられた歴史ある錠前を優しく見つめています。",
+    "alt_ja": "海底でゴーグルをつけて難破船の錠前を発見する黄色いアヒルのイラスト。"
+  },
+  "selected_image_number": 2,
+  "selected_title_number": 2,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "NO LONGER UNDER LOCK AND KEY!",
+  "final_selection_reply": "2",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-13T14:35:34.016311+00:00"
 }
