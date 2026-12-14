@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-14",
   "generated_at": "2026-12-14T10:16:55.254734+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-14/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 1,
+  "selected_image_concept": {
+    "number": 1,
+    "title_en": "BILL-IEVE IT OR NOT: WE AGE ALIKE",
+    "concept_en": "A warm visual metaphor for the study’s connection between dog and human longevity patterns, represented by a friendly Daily Duck and a dog sharing a reflective moment.",
+    "composition_en": "Landscape hero composition with the recognizable yellow Daily Duck in the foreground beside a friendly dog. Behind them, two large, softly glowing concentric age rings mirror one another without showing numbers or dates. The duck faces the viewer with a warm expression while the dog looks toward the matching rings, creating a sense of curiosity and companionship. Clean modern editorial styling, gentle golden and teal palette, uncluttered background, strong central focal point.",
+    "generation_prompt_en": "Create one premium clean modern landscape editorial hero image, wide 16:9 composition. Show a recognizable friendly yellow duck mascot with an orange beak, large dark glossy eyes, a small feather tuft, and a warm approachable expression standing beside a friendly dog. Use two abstract softly glowing concentric rings behind them as a non-literal visual metaphor for connected longevity patterns; no numbers, no dates, no charts, no scientific labels. The duck and dog should feel curious and companionable, with the duck as the clear focal point. Warm golden light, soft teal and cream background, polished magazine illustration, simple uncluttered composition, charming but sophisticated, realistic-soft 3D editorial style. No logos, no watermark, no UI, no readable text, no headline in the image.",
+    "alt_en": "A friendly yellow duck and a dog stand together before matching abstract rings symbolizing connected patterns of growing older.",
+    "title_ja": "ビルリーブ・イット・オア・ノット：似たように年を重ねる？",
+    "concept_ja": "犬と人間の長寿パターンのつながりを、親しげなデイリー・ダックと犬が見つめる共鳴する輪で表現する、温かなビジュアルメタファー。",
+    "composition_ja": "横長のヒーロー構図。手前に、オレンジ色のくちばし、大きく艶のある黒い目、小さな羽毛の tuft、親しみやすい表情を持つ黄色いデイリー・ダックと、友好的な犬を並べる。背景には数字や日付のない、柔らかく光る同心円を2つ配置し、つながった長寿パターンを抽象的に示す。ダックは見る人に向き、犬は対応する輪を見つめる。温かな金色とティール、クリームを基調にした、すっきりした現代的なプレミアム編集イラスト。",
+    "alt_ja": "つながった年齢パターンを象徴する抽象的な輪の前に、黄色いアヒルと犬が並んで立っている。"
+  },
+  "selected_image_number": 1,
+  "selected_title_number": 1,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "BILL-IEVE IT OR NOT: WE AGE ALIKE",
+  "final_selection_reply": "1",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-14T12:06:31.383189+00:00"
 }
