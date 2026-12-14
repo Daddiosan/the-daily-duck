@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2026-12-14T12:06:52.115691+00:00",
+  "issue_date": "2026-12-14",
+  "image": "assets/ducks/2026-12-14-the-long-lived-lab.png",
+  "page": "ducks/2026-12-14/index.html",
+  "title": "BILL-IEVE IT OR NOT: WE AGE ALIKE",
+  "duck_name": "The Long-Lived Lab",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}

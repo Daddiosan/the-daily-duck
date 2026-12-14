@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-14",
+    "displayDate": "December 14, 2026",
+    "slug": "the-long-lived-lab",
+    "title": "THE LONG-LIVED LAB",
+    "duckName": "The Long-Lived Lab",
+    "storyTitleEn": "BILL-IEVE IT OR NOT: WE AGE ALIKE",
+    "storyTitleJa": "犬と人間の「年を重ねるパターン」に共通点？",
+    "image": "assets/ducks/2026-12-14-the-long-lived-lab.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for The Long-Lived Lab",
+    "imageAltJa": "The Long-Lived LabをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "Dogs may have more in common with us than their enthusiastic greetings and snack-seeking suggest. A study connects patterns in dog and human longevity, inviting a fresh look at how the two species grow older. With examples ranging from barking to squirrel-chasing and grass-snacking, it is a warm reminder that life’s rhythms can be surprisingly relatable—even when they come with four paws.",
+    "storyJa": "犬は、元気な出迎えやおやつを探す姿だけでなく、私たちと共通するところがあるのかもしれません。ある研究が、犬と人間の長寿パターンを結びつけました。吠えることからリスを追うこと、草を食べることまで登場するこの話は、4本足の仲間にも、人生のリズムに意外な共通点があるのかもしれないと感じさせてくれます。",
+    "duckEn": "A little barking, a little grass-snacking, and a lot to ponder.",
+    "duckJa": "ちょっと吠えて、ちょっと草を食べて、考えることはたくさん。",
+    "sourceLabel": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-dog-human-longevity-patterns.html",
+    "archiveSummaryEn": "Dogs and humans may share more than companionship: a study connects patterns in how we grow older. Add barking, squirrel-chasing, and grass-snacking, and you have one very relatable longevity story.",
+    "archiveSummaryJa": "犬と人間は、仲良しというだけでなく、年を重ねるパターンにも共通点があるのかもしれません。吠える、リスを追う、草を食べる——親しみを感じる長寿の話です。",
+    "reasonEn": "Dogs and humans may share more than companionship: a study connects patterns in how we grow older. Add barking, squirrel-chasing, and grass-snacking, and you have one very relatable longevity story.",
+    "reasonJa": "犬と人間は、仲良しというだけでなく、年を重ねるパターンにも共通点があるのかもしれません。吠える、リスを追う、草を食べる——親しみを感じる長寿の話です。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-13",
     "displayDate": "December 13, 2026",
     "slug": "the-secret-keeper-lock",
