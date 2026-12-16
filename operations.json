@@ -1,11 +1,10 @@
 {
   "first_seen": {
-    "The Daily Duck - Design Selection Check:Design Selection Check scheduled trigger": "2026-12-15T03:47:53.873429+00:00",
     "The Daily Duck - X Publish:X Publish": "2026-12-10T19:53:57.948800+00:00"
   },
-  "last_send_at": "2026-12-16T00:30:38.424556+00:00",
+  "last_send_at": "2026-12-16T12:32:03.844988+00:00",
   "paused_at": null,
-  "send_count": 1,
+  "send_count": 2,
   "send_date": "2026-12-16",
   "version": 1
 }
