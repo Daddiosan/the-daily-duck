@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2026-12-17T04:17:04.730060+00:00",
+  "issue_date": "2026-12-17",
+  "image": "assets/ducks/2026-12-17-secret-book-saver.png",
+  "page": "ducks/2026-12-17/index.html",
+  "title": "DUCKING THE ROYAL DECREE!",
+  "duck_name": "Secret Book Saver",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}
