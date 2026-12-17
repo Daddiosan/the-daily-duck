@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-17",
   "generated_at": "2026-12-17T02:07:41.070390+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-17/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 1,
+  "selected_image_concept": {
+    "number": 1,
+    "title_en": "The Secret Tudor Compartment",
+    "concept_en": "The yellow duck mascot wearing a dark velvet cloak gently places a rare leather-bound ancient book into a hidden wooden wall compartment inside a warm candlelit royal study.",
+    "composition_en": "Horizontal medium shot. A cozy 16th-century Tudor study with dark oak paneling, glowing candlelight, and stacked ancient volumes. The yellow duck stands on a wooden stool, carefully sliding the book into a secret wall panel. Warm golden light highlights the mascot's glossy eyes and orange beak.",
+    "generation_prompt_en": "A clean, modern visual editorial photograph in landscape orientation. A charming friendly yellow duck mascot with dark glossy eyes, an orange beak, and a small feather tuft, wearing a subtle dark red velvet Tudor cloak. The duck is standing in a warm, candlelit 16th-century library with carved oak paneling, carefully tucking a thick leather-bound ancient book into a secret compartment behind a bookcase. Warm ambient lighting, soft focus background, high-end editorial composition, no text, no logos.",
+    "alt_en": "A friendly yellow duck mascot in a velvet cloak carefully hiding an ancient book inside a secret wooden wall compartment of a candlelit Tudor library.",
+    "title_ja": "チューダー朝の秘密の隠し棚",
+    "concept_ja": "ダークカラーのベルベットマントを羽織った黄色いアヒルのマスコットが、温かみのあるキャンドルの光に包まれた王室の書斎で、希少な革装丁の古書を壁の秘密の隠し棚へ静かに収める場面です。",
+    "composition_ja": "横長のミディアムショット。ダークオークの木目パネルとキャンドルの柔らかな光に包まれた16世紀風の書斎。アヒルのマスコットが木製の踏み台に立ち、本を隠し棚に滑り込ませています。光がアヒルのつぶらな目とオレンジ色のくちばしを温かく照らします。",
+    "alt_ja": "ベルベットのマントを着た黄色いアヒルのマスコットが、キャンドルが灯るチューダー朝風の書斎で古代の禁書を秘密の壁棚に隠している様子。"
+  },
+  "selected_image_number": 1,
+  "selected_title_number": 1,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "DUCKING THE ROYAL DECREE!",
+  "final_selection_reply": "1",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-17T04:16:43.592649+00:00"
 }
