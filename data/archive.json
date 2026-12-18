@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-18",
+    "displayDate": "December 18, 2026",
+    "slug": "the-festive-wildlife-crew",
+    "title": "THE FESTIVE WILDLIFE CREW",
+    "duckName": "The Festive Wildlife Crew",
+    "storyTitleEn": "WADDLE YOU BELIEVE IT?",
+    "storyTitleJa": "王冠をかぶるイバラカンザシと、一年中贈り物をするクモ",
+    "image": "assets/ducks/2026-12-18-the-festive-wildlife-crew.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for The Festive Wildlife Crew",
+    "imageAltJa": "The Festive Wildlife CrewをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "Some animals seem to have taken inspiration from the holiday season. Christmas tree worms wear crown-like forms, while spiders are known for giving gifts all year round. Nature has its own wonderfully unexpected festive flair.",
+    "storyJa": "まるでホリデーシーズンに影響を受けたかのような動物たちがいます。イバラカンザシは王冠のような姿を見せ、クモは一年を通して贈り物をします。自然界には、思いがけず楽しいクリスマスらしさがあるようです。",
+    "duckEn": "Nature’s holiday decorations and gift-givers are ready for their close-up.",
+    "duckJa": "自然界の飾り役と贈り物役が、主役の座を狙っています。",
+    "sourceLabel": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-christmas-tree-worms-crowns-spiders.html",
+    "archiveSummaryEn": "Christmas tree worms wear crowns, and spiders give gifts all year round. Nature’s festive traditions can be wonderfully strange—and surprisingly cheerful.",
+    "archiveSummaryJa": "イバラカンザシは王冠をかぶり、クモは一年中贈り物をします。自然界のクリスマス風習は、奇妙で楽しく、ちょっと意外です。",
+    "reasonEn": "Christmas tree worms wear crowns, and spiders give gifts all year round. Nature’s festive traditions can be wonderfully strange—and surprisingly cheerful.",
+    "reasonJa": "イバラカンザシは王冠をかぶり、クモは一年中贈り物をします。自然界のクリスマス風習は、奇妙で楽しく、ちょっと意外です。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-17",
     "displayDate": "December 17, 2026",
     "slug": "secret-book-saver",
