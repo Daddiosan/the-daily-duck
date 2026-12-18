@@ -1,11 +1,10 @@
 {
   "first_seen": {
-    "The Daily Duck - X Publish:X Publish": "2026-12-10T19:53:57.948800+00:00",
-    "The Daily Duck Automation": "2026-12-17T22:53:10.148838+00:00"
+    "The Daily Duck - X Publish:X Publish": "2026-12-10T19:53:57.948800+00:00"
   },
-  "last_send_at": "2026-12-17T22:53:10.148838+00:00",
+  "last_send_at": "2026-12-18T06:44:42.275093+00:00",
   "paused_at": null,
-  "send_count": 2,
+  "send_count": 3,
   "send_date": "2026-12-18",
   "version": 1
 }
