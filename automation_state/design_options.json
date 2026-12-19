@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-19",
   "generated_at": "2026-12-19T09:50:11.704468+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-19/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 2,
+  "selected_image_concept": {
+    "number": 2,
+    "title_en": "Spotlight on the Prehistoric Punk Rocker",
+    "concept_en": "A charming visual metaphor where the Daily Duck mascot shines a tiny vintage studio spotlight onto a mini stone pedestal featuring the ancient spiky snail fossil.",
+    "composition_en": "Landscape framing. The cute yellow duck mascot stands on the left holding a miniature brass spotlight, illuminating a small dark stone display stand in the center. Atop the pedestal sits a tiny prehistoric snail with a dramatic, spiky shell resembling a punk mohawk hairstyle. Soft atmospheric glow in a clean studio setting.",
+    "generation_prompt_en": "A clean, modern editorial studio scene featuring a cute, friendly yellow duck mascot with an orange beak, glossy dark eyes, and a small feather tuft standing beside a small stone display stand. The duck points a small vintage desk lamp toward a tiny, remarkably detailed prehistoric snail shell with spiky punk hairdo ridges sitting on the pedestal. Warm glowing illumination, soft background, elegant modern studio lighting, shallow depth of field, landscape hero image.",
+    "alt_en": "The Daily Duck mascot shining a light on a tiny fossil snail with a spiky shell on a small display pedestal.",
+    "title_ja": "太古のパンクロッカーにスポットライト",
+    "concept_ja": "アヒルのマスコットが小さなヴィンテージのスポットライトを操作し、ミニチュアの台座に飾られたトゲトゲの殻（パンクなヘアスタイル）を持つ太古のカタツムリ化石を照らす編集記事風コンセプト。",
+    "composition_ja": "横長構図。左側に黄色いアヒルのマスコットが立ち、小さな真鍮のライトを中央の黒い石製台座に向けています。台座の上には、パンクロックのモヒカンのようなトゲトゲした殻を持つ小さなカタツムリ化石が誇らしげに輝いています。温かみのあるスタジオ光と控えめな背景効果。",
+    "alt_ja": "小さな展示台の上に置かれたトゲトゲの殻を持つカタツムリ化石にライトを当てるThe Daily Duckのマスコット。"
+  },
+  "selected_image_number": 2,
+  "selected_title_number": 2,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "HAIR TODAY, STILL HERE AFTER 99 MILLION YEARS!",
+  "final_selection_reply": "2",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-19T09:59:44.444727+00:00"
 }
