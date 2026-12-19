@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2026-12-19T10:00:10.749476+00:00",
+  "issue_date": "2026-12-19",
+  "image": "assets/ducks/2026-12-19-punk-snail.png",
+  "page": "ducks/2026-12-19/index.html",
+  "title": "HAIR TODAY, STILL HERE AFTER 99 MILLION YEARS!",
+  "duck_name": "Punk Snail",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}
