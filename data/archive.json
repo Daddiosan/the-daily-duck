@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-20",
+    "displayDate": "December 20, 2026",
+    "slug": "nickel-shrew",
+    "title": "NICKEL SHREW",
+    "duckName": "Nickel Shrew",
+    "storyTitleEn": "WADDLE WE FIND NEXT?",
+    "storyTitleJa": "ロッキー山脈でニッケルより軽い新種のトガリネズミを発見",
+    "image": "assets/ducks/2026-12-20-nickel-shrew.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Nickel Shrew",
+    "imageAltJa": "Nickel ShrewをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "A tiny new shrew has been found hiding in the Rockies. Lighter than a nickel, this newly discovered mammal offers an adorable reminder that the natural world can still surprise us in wonderfully small ways.",
+    "storyJa": "ロッキー山脈で、とても小さな新種のトガリネズミが見つかりました。ニッケルよりも軽いこの新たな哺乳類は、自然界が今もなお、驚くほど小さな形で私たちを驚かせてくれることを思い出させてくれます。",
+    "duckEn": "Small enough to surprise, charming enough to steal the spotlight.",
+    "duckJa": "小さくてびっくり、愛らしさで主役の座をさらいます。",
+    "sourceLabel": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-shrew-rockies.html",
+    "archiveSummaryEn": "A tiny new shrew has been found in the Rockies—and it weighs less than a nickel. A wonderfully small surprise from the natural world.",
+    "archiveSummaryJa": "ロッキー山脈で、ニッケルより軽い小さな新種のトガリネズミが見つかりました。自然界から届いた、なんとも小さなサプライズです。",
+    "reasonEn": "A tiny new shrew has been found in the Rockies—and it weighs less than a nickel. A wonderfully small surprise from the natural world.",
+    "reasonJa": "ロッキー山脈で、ニッケルより軽い小さな新種のトガリネズミが見つかりました。自然界から届いた、なんとも小さなサプライズです。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-19",
     "displayDate": "December 19, 2026",
     "slug": "punk-snail",

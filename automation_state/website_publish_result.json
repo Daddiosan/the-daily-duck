@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2026-12-20T04:25:22.997749+00:00",
+  "issue_date": "2026-12-20",
+  "image": "assets/ducks/2026-12-20-nickel-shrew.png",
+  "page": "ducks/2026-12-20/index.html",
+  "title": "WADDLE WE FIND NEXT?",
+  "duck_name": "Nickel Shrew",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}
