@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-20",
   "generated_at": "2026-12-20T03:10:18.870919+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-20/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 1,
+  "selected_image_concept": {
+    "number": 1,
+    "title_en": "WADDLE WE FIND NEXT?",
+    "concept_en": "A cheerful discovery scene in the Rockies where the Daily Duck mascot encounters the newly found tiny shrew.",
+    "composition_en": "Landscape hero composition with the friendly yellow duck in the foreground, crouching beside a small natural rock opening in a Rocky Mountain setting. The tiny shrew peeks gently from the shadowed opening as the duck reacts with warm-eyed curiosity. Use layered mountain ridges, soft morning light, earthy greens and golds, and a clear focal point on the duck and shrew. Keep the mood charming, fresh, and editorial.",
+    "generation_prompt_en": "Create one clean, modern, premium editorial landscape hero image for a warm animal-discovery story. Show a recognizable friendly yellow duck mascot with an orange beak, large dark glossy eyes, a small feather tuft, and a warm approachable expression. The duck is in the foreground of a natural Rocky Mountain landscape, gently leaning toward a small rock opening where a tiny brown-gray shrew peeks out. Use soft morning light, tasteful natural colors, shallow atmospheric depth, simple polished shapes, and a strong focal point on the duck and shrew. The shrew should look like a real small mammal, not a fantasy creature. No logos, no watermarks, no UI, no readable text, no headline, no labels, no exaggerated anthropomorphic clothing, landscape 16:9 composition.",
+    "alt_en": "A friendly yellow duck discovers a tiny shrew peeking from a rock opening in the Rockies.",
+    "title_ja": "次は何を見つけるの？",
+    "concept_ja": "ロッキー山脈で、デイリー・ダックのマスコットが新しく見つかった小さなトガリネズミに出会う、明るい発見の場面です。",
+    "composition_ja": "横長のヒーロー構図。手前で、親しみやすい黄色いアヒルがロッキー山脈の自然の中にある小さな岩の隙間をのぞき込みます。隙間の影から小さなトガリネズミがそっと顔を出し、アヒルは温かな好奇心を見せます。山並み、柔らかな朝の光、自然な緑と金色を重ね、アヒルとトガリネズミを主役にします。",
+    "alt_ja": "黄色いアヒルが、ロッキー山脈の岩の隙間から顔を出す小さなトガリネズミを見つけている。"
+  },
+  "selected_image_number": 1,
+  "selected_title_number": 1,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "WADDLE WE FIND NEXT?",
+  "final_selection_reply": "1",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-20T04:24:53.294019+00:00"
 }
