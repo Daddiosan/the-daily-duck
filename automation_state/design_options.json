@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-21",
   "generated_at": "2026-12-21T01:17:38.543195+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-21/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 2,
+  "selected_image_concept": {
+    "number": 2,
+    "title_en": "The Micro Catapult Launch Arc",
+    "concept_en": "A dynamic macro snapshot depicting a tiny glistening droplet launched into the air by a spotted lanternfly, while the yellow duck mascot watches the glowing flight path in surprise and delight.",
+    "composition_en": "Landscape composition. In the middle-right area, a spotted lanternfly sits on a branch as a tiny clear droplet flies upward along a subtle glowing arc across the frame. On the left side, the yellow duck mascot stands admiring the flight trajectory with open eyes and a cheerful expression. Clean sunlight and soft green environment.",
+    "generation_prompt_en": "Macro editorial photo showing a cute yellow duck mascot watching a tiny spotted lanternfly flicking a shiny water droplet into the air, a visible motion trail arc in mid-air, bright sunlight filtering through leaves, clean aesthetic, landscape framing, sharp focus, heartwarming narrative image.",
+    "alt_en": "Yellow duck mascot watching a spotted lanternfly launch a glowing droplet through the air along a curved motion path.",
+    "title_ja": "ミクロ・カタパルトの発射軌道",
+    "concept_ja": "モザイクハゴロモが小さな水滴を勢いよく跳ね飛ばす瞬間とその綺麗な放物線軌道を、感心した表情で見つめる黄色いアヒルのコンセプト。",
+    "composition_ja": "横長の構図。中央右寄りの枝に止まったモザイクハゴロモから空中へと放たれる小さな水滴が描く光の軌道を中心に配し、左側でアヒルのマスコットが感嘆の表情でそれを見上げる、躍動感と洗練された雰囲気。",
+    "alt_ja": "モザイクハゴロモが空中に放った光る水滴の軌道を、笑顔で見上げる黄色いアヒルのマスコット。"
+  },
+  "selected_image_number": 2,
+  "selected_title_number": 2,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "STICKY BUSINESS TAKES FLIGHT",
+  "final_selection_reply": "2",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-21T13:26:55.367577+00:00"
 }
