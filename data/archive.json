@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-21",
+    "displayDate": "December 21, 2026",
+    "slug": "catapult-bug",
+    "title": "CATAPULT BUG",
+    "duckName": "Catapult Bug",
+    "storyTitleEn": "STICKY BUSINESS TAKES FLIGHT",
+    "storyTitleJa": "モザイクハゴロモ、体内のカタパルトを使って粘着性の老廃物を跳ね飛ばす",
+    "image": "assets/ducks/2026-12-21-catapult-bug.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Catapult Bug",
+    "imageAltJa": "Catapult BugをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "Nature is full of surprising adaptations. Researchers have found that the spotted lanternfly uses a built-in catapult mechanism to launch its sticky waste far away, keeping itself clean and clear.",
+    "storyJa": "自然界には驚くべき適応が溢れています。研究によると、モザイクハゴロモは体内のカタパルト機構を使って粘着性の老廃物を遠くへ跳ね飛ばし、自らを清潔に保っていることが分かりました。",
+    "duckEn": "Quack! Launching sticky trouble far away is quite a trick!",
+    "duckJa": "クワック！厄介なベタベタを遠くに飛ばすなんて、すごい技術だね！",
+    "sourceLabel": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html",
+    "archiveSummaryEn": "The spotted lanternfly comes equipped with a built-in catapult to flick away its sticky waste! Nature never ceases to amaze.",
+    "archiveSummaryJa": "モザイクハゴロモは体内のカタパルトを使って粘着性の老廃物を跳ね飛ばします！自然の仕組みには驚かされるばかりです。",
+    "reasonEn": "The spotted lanternfly comes equipped with a built-in catapult to flick away its sticky waste! Nature never ceases to amaze.",
+    "reasonJa": "モザイクハゴロモは体内のカタパルトを使って粘着性の老廃物を跳ね飛ばします！自然の仕組みには驚かされるばかりです。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-20",
     "displayDate": "December 20, 2026",
     "slug": "nickel-shrew",
