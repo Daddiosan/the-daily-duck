@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-22",
   "generated_at": "2026-12-22T09:27:00.894144+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-22/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 1,
+  "selected_image_concept": {
+    "number": 1,
+    "title_en": "EGG-CELLENT ANCIENT DEFENSE!",
+    "concept_en": "A grand museum-fossil scene presenting the Triceratops as an unexpectedly formidable herbivore.",
+    "composition_en": "Landscape hero composition inside a bright modern natural-history museum. A monumental Triceratops skeleton dominates the center-left, viewed from a slightly low angle so its three horns and broad frill feel powerful. The friendly yellow Daily Duck mascot stands in the lower-right foreground, looking up with impressed warm curiosity. A restrained T. rex skeleton silhouette appears farther behind the exhibit for scale and tension, without showing an attack. Clean architectural space, soft amber museum lighting, premium editorial mood, strong focal hierarchy.",
+    "generation_prompt_en": "Create one clean, modern, premium editorial landscape hero image for a science-and-nature story. Show a monumental Triceratops fossil skeleton in a bright contemporary natural-history museum, centered slightly left and viewed from a low three-quarter angle, with its three horns and broad frill clearly recognizable. Place a friendly recognizable yellow duck mascot in the lower-right foreground: orange beak, large dark glossy eyes, small feather tuft, warm approachable expression, looking up in impressed curiosity. Include only a subtle distant T. rex skeleton silhouette behind the exhibit to suggest predator-versus-prey tension, not an attack. Warm amber museum lighting, elegant negative space, polished realistic illustration with gentle charm, crisp anatomy, landscape framing. No logos, no watermarks, no UI, no readable text, no headline, no gore, no extra characters.",
+    "alt_en": "A friendly yellow duck looks up at a towering Triceratops skeleton in a warmly lit museum, with a distant T. rex silhouette suggesting the ancient predator-versus-prey story.",
+    "title_ja": "古代のエッグセレントな守り",
+    "concept_ja": "思いがけず手ごわかった草食恐竜として、トリケラトプスを壮大な化石展示で見せる構想です。",
+    "composition_ja": "明るく現代的な自然史博物館を舞台にした横長のヒーロー構図。中央左に巨大なトリケラトプスの骨格を置き、やや低い目線から三本の角と大きなフリルが力強く見えるようにします。右下手前には、感心したように見上げる黄色いデイリー・ダックを配置。遠くに控えめなT.レックスの骨格シルエットを置き、襲撃ではなく捕食者と獲物の緊張感を示します。暖かな琥珀色の照明と洗練された余白で、親しみやすく上質に仕上げます。",
+    "alt_ja": "暖かな博物館で、黄色いアヒルが巨大なトリケラトプスの骨格を見上げている。遠くのT.レックスのシルエットが、太古の捕食者と獲物の物語を示している。"
+  },
+  "selected_image_number": 1,
+  "selected_title_number": 1,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "EGG-CELLENT ANCIENT DEFENSE!",
+  "final_selection_reply": "1",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-22T10:46:49.809120+00:00"
 }
