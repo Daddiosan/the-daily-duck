@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-22",
+    "displayDate": "December 22, 2026",
+    "slug": "the-triceratops-toughnut",
+    "title": "THE TRICERATOPS TOUGHNUT",
+    "duckName": "The Triceratops Toughnut",
+    "storyTitleEn": "EGG-CELLENT ANCIENT DEFENSE!",
+    "storyTitleJa": "健康なトリケラトプスがT.レックスにとって危険な獲物だった理由",
+    "image": "assets/ducks/2026-12-22-the-triceratops-toughnut.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for The Triceratops Toughnut",
+    "imageAltJa": "The Triceratops ToughnutをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "A giant Triceratops skeleton is shedding light on a dramatic question from the dinosaur era: why could a healthy adult be dangerous prey for T. rex? The fossil offers an accessible glimpse of the risks involved in taking on such a formidable herbivore—and makes the ancient underdog story feel surprisingly vivid.",
+    "storyJa": "巨大なトリケラトプスの骨格が、恐竜時代の劇的な疑問に光を当てています。なぜ健康な成体が、T.レックスにとって危険な獲物になり得たのでしょうか。この化石は、これほど手ごわい草食恐竜に挑むことにどんなリスクがあったのかを、わかりやすく伝えてくれます。太古の「弱者」の物語が、驚くほど身近に感じられる発見です。",
+    "duckEn": "Even the biggest predators had to think twice about dinner.",
+    "duckJa": "最大級の捕食者でも、食事の前にはよく考えないといけなかったのです。",
+    "sourceLabel": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-giant-triceratops-skeleton-reveals-healthy.html",
+    "archiveSummaryEn": "A giant Triceratops skeleton reveals why a healthy adult could be dangerous prey for T. rex. Some ancient underdogs were seriously tough.",
+    "archiveSummaryJa": "巨大なトリケラトプスの骨格が、健康な成体がなぜT.レックスにとって危険な獲物だったのかを明らかにします。太古の弱者は、かなり手ごわかったようです。",
+    "reasonEn": "A giant Triceratops skeleton reveals why a healthy adult could be dangerous prey for T. rex. Some ancient underdogs were seriously tough.",
+    "reasonJa": "巨大なトリケラトプスの骨格が、健康な成体がなぜT.レックスにとって危険な獲物だったのかを明らかにします。太古の弱者は、かなり手ごわかったようです。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-21",
     "displayDate": "December 21, 2026",
     "slug": "catapult-bug",
