@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-23",
   "generated_at": "2026-12-23T08:48:33.118439+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-23/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 1,
+  "selected_image_concept": {
+    "number": 1,
+    "title_en": "QUACK TO THE SHIMMER!",
+    "concept_en": "A playful visual reveal of an endangered Australian frog displaying its hidden color-shifting skin superpower beside the friendly Daily Duck mascot.",
+    "composition_en": "Landscape hero composition with the recognizable yellow duck mascot on the left, orange beak, large dark glossy eyes, small feather tuft, and warm curious expression. Place a charming frog prominently on the right, its skin transitioning visibly from cool blue to luminous green with a soft shimmering effect. Use a clean, premium editorial background with layered abstract color light rather than a specific habitat. Keep the frog and duck as the clear focal points, with generous uncluttered space and a sense of delighted discovery.",
+    "generation_prompt_en": "Create one clean, modern, charming premium editorial landscape hero image. Show a recognizable friendly yellow duck mascot on the left with an orange beak, large dark glossy eyes, a small feather tuft, and a warm approachable expression. Show a charming endangered Australian frog on the right as the main subject, with clearly shimmering skin that transitions from blue to green to illustrate its color-shifting superpower. Use soft abstract bands of luminous color in the background as a visual metaphor for the reveal, not a literal scientific diagram. Warm natural lighting, polished 3D editorial illustration, strong focal point, simple composition, balanced negative space, inviting sense of wonder. No logos, no watermark, no user interface, no readable text, no headline, no letters or numbers embedded in the image.",
+    "alt_en": "The Daily Duck mascot looks with wonder at an Australian frog whose shimmering skin shifts from blue to green.",
+    "title_ja": "クワック・トゥ・ザ・シマー！",
+    "concept_ja": "絶滅危惧種のオーストラリアのカエルが、隠された色の変化する能力を見せる瞬間を、デイリー・ダックのマスコットとともに楽しく描くビジュアルです。",
+    "composition_ja": "横長のヒーロー構図。左側に、オレンジ色のくちばし、大きく光沢のある黒い目、小さな羽毛の房、親しみやすい表情を持つ黄色いアヒルのマスコットを配置します。右側にはカエルを大きく描き、皮膚が青から明るい緑へと変化しながらきらめく様子を表現します。特定の生息地ではなく、抽象的な色の光を背景に用い、発見の喜びと驚きを演出します。",
+    "alt_ja": "デイリー・ダックのマスコットが、青から緑へ変化する光沢のある皮膚を持つオーストラリアのカエルを驚きの表情で見つめている。"
+  },
+  "selected_image_number": 1,
+  "selected_title_number": 1,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "QUACK TO THE SHIMMER!",
+  "final_selection_reply": "1",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-23T17:02:25.258123+00:00"
 }
