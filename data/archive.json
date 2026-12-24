@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-24",
+    "displayDate": "December 24, 2026",
+    "slug": "whistle-quail",
+    "title": "WHISTLE QUAIL",
+    "duckName": "Whistle Quail",
+    "storyTitleEn": "SINGING TO THEIR OWN TUNE!",
+    "storyTitleJa": "オスのウズラ、「ボブホワイト！」の鳴き声に個性",
+    "image": "assets/ducks/2026-12-24-whistle-quail.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Whistle Quail",
+    "imageAltJa": "Whistle QuailをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "The familiar “Bobwhite!” call may not sound exactly the same from every male quail. A new animal discovery reveals that male quail give their namesake whistle an individual twist, adding a little personality to one of nature’s recognizable sounds.",
+    "storyJa": "おなじみの「ボブホワイト！」という鳴き声は、どのオスのウズラもまったく同じように鳴くわけではないようです。新たな動物研究から、オスのウズラが名前の由来となった口笛のような声に、それぞれ独自の変化を加えていることが分かりました。自然界でよく知られた声にも、ちょっとした個性があるようです。",
+    "duckEn": "Same signature call, completely different flair.",
+    "duckJa": "おなじみの鳴き声も、個性たっぷり。",
+    "sourceLabel": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-bobwhite-male-quail-individual-namesake.html",
+    "archiveSummaryEn": "Male quail give their famous “Bobwhite!” call an individual twist. Even a classic whistle can have personal style. 🐦",
+    "archiveSummaryJa": "オスのウズラは、有名な「ボブホワイト！」の鳴き声にそれぞれ独自の変化をつけているそうです。定番の口笛にも、個性が光ります。🐦",
+    "reasonEn": "Male quail give their famous “Bobwhite!” call an individual twist. Even a classic whistle can have personal style. 🐦",
+    "reasonJa": "オスのウズラは、有名な「ボブホワイト！」の鳴き声にそれぞれ独自の変化をつけているそうです。定番の口笛にも、個性が光ります。🐦",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-23",
     "displayDate": "December 23, 2026",
     "slug": "shimmering-frog",
