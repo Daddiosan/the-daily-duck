@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-24",
   "generated_at": "2026-12-24T08:14:33.419810+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-24/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 2,
+  "selected_image_concept": {
+    "number": 2,
+    "title_en": "Backstage Vocal Style",
+    "concept_en": "The Daily Duck mascot playfully holds a miniature wooden acoustic microphone for a confident quail in a cozy forest studio setting.",
+    "composition_en": "Landscape 16:9 composition. The yellow duck mascot sits on a mossy tree stump in a sun-dappled forest clearing, holding out a tiny carved wooden microphone toward a sleek, confident quail that is mid-whistle. Gentle rays of light create a warm, magical backstage ambiance.",
+    "generation_prompt_en": "Editorial horizontal illustration of the iconic yellow duck mascot with dark glossy eyes and orange beak, sitting comfortably on a mossy tree stump in a sunlit forest. The duck playfully holds a tiny carved wooden microphone toward a small brown quail. Warm ray of sunlight filtering through leaves, serene bokeh, charming storytelling, 3D digital art style, clean composition, landscape 16:9 format, no text, no watermarks.",
+    "alt_en": "The Daily Duck mascot holding a tiny wooden microphone for a whistling male quail in a warm forest setting.",
+    "title_ja": "森のボーカルレッスン",
+    "concept_ja": "陽光が差し込む森の中で、デイリー・ダックが小さな木製マイクをウズラに向け、まるでボーカルテストをしているかのような遊び心あふれる場面。",
+    "composition_ja": "横長16:9構図。苔むした切り株の上に座った黄色いアヒルが、木彫りの小さなマイクを自信たっぷりに鳴くウズラへと差し出しています。木漏れ日と柔らかいボケ味が温かい雰囲気を演出します。",
+    "alt_ja": "温かみのある森の中で、鳴き声を上げるオスのウズラに小さな木製マイクを差し出すデイリー・ダック。"
+  },
+  "selected_image_number": 2,
+  "selected_title_number": 2,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "SINGING TO THEIR OWN TUNE!",
+  "final_selection_reply": "2",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-24T16:42:55.500504+00:00"
 }
