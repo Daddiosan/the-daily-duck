@@ -1,0 +1,16 @@
+{
+  "action": "ARCHIVE_ONLY_PUBLISHED",
+  "at": "2026-12-26T13:36:06.655699+00:00",
+  "issue_date": "2026-12-16",
+  "image": "assets/ducks/2026-12-16-reef-night-observer.png",
+  "page": "ducks/2026-12-16/index.html",
+  "title": "A BRIEF HARVEST UNDER THE MOON",
+  "duck_name": "Reef Night Observer",
+  "publication_mode": "ARCHIVE_ONLY",
+  "x_publish_requested": false,
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}
