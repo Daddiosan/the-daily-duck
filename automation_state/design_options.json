@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-25",
   "generated_at": "2026-12-25T07:55:22.823983+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-25/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 1,
+  "selected_image_concept": {
+    "number": 1,
+    "title_en": "Lab Curiosity",
+    "concept_en": "The Daily Duck mascot and a curious baboon at a modern research station, choosing a glowing puzzle panel over a tray of fresh fruits.",
+    "composition_en": "A clean, warm-toned laboratory setting with soft editorial lighting. On the right, a friendly baboon intently interacts with a sleek colorful touch-puzzle board. Beside the baboon, the iconic yellow duck mascot with dark glossy eyes and a small feather tuft watches with a warm, encouraging expression. An untouched bowl of apples and bananas sits in the soft-focus foreground.",
+    "generation_prompt_en": "A clean modern editorial photo of a friendly yellow duck mascot with an orange beak and small feather tuft alongside a curious baboon. The baboon is intently solving a glowing colorful puzzle board on a low table. Next to them sits a bowl of fresh fruit, completely ignored. Warm studio lighting, wide landscape angle, rich textures, cozy atmosphere, high editorial visual quality.",
+    "alt_en": "Yellow duck mascot sitting beside a baboon as it solves a glowing puzzle board instead of eating fresh fruit nearby.",
+    "title_ja": "研究室の好奇心",
+    "concept_ja": "明るい研究室で、アヒル隊長と好奇心旺盛なヒヒが、新鮮なフルーツよりも光るパズルパネルを選ぶ姿を描くビジュアル。",
+    "composition_ja": "温かみのある清潔な研究室。色鮮やかなタッチパズルパネルに夢中になるヒヒの隣で、アヒル隊長が見守っています。手前には手づかずのフルーツボウルが置かれた構図です。",
+    "alt_ja": "手つかずのフルーツの脇で、光るパズルボードに夢中になるヒヒとそれを見守る黄色いアヒル隊長。"
+  },
+  "selected_image_number": 1,
+  "selected_title_number": 1,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "QUACK THE CODE!",
+  "final_selection_reply": "1",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-26T07:59:25.024690+00:00"
 }
