@@ -6,6 +6,7 @@
       "automatic_retry_allowed": false,
       "billing_evidence_sha256": "bf48c1d661f82a87543f25ba0059cc69c96e678e12b2d5984470d7038cb40f0a",
       "issue_date": "2026-12-10",
+      "media_id": "2137010545869930496",
       "reserved_usd_before_pilot": "0.055",
       "state": "POST_IN_FLIGHT",
       "upload_charge_status": "UNMEASURED_PREPAID_PILOT",
