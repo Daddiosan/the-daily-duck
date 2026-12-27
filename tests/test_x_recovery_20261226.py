@@ -27,6 +27,20 @@ def billing():
             'auto_recharge_source': source}
 
 
+def capped_pilot_billing(**overrides):
+    evidence = billing()
+    evidence.pop('upload_unit_price_usd')
+    evidence.pop('upload_price_source')
+    evidence['pilot_upload_cap'] = {
+        'issue_date': target.DATES[0], 'max_uploads': 1, 'account_id': target.ACCOUNT,
+        'endpoint': 'POST /2/media/upload', 'currency': 'USD', 'verified_at': NOW.isoformat(),
+        'basis': 'provider_guaranteed_all_in_per_request_maximum', 'amount_usd': '23.210',
+        'source': {'url': 'https://console.x.com/', 'evidence_sha256': 'c' * 64},
+        **overrides,
+    }
+    return evidence
+
+
 class Store:
     def __init__(self):
         self.state = {'version': 1, 'manifest_sha256': 'manifest', 'account_id': target.ACCOUNT,
@@ -112,8 +126,77 @@ class RecoveryTests(unittest.TestCase):
         self.create = patch.object(target.publish_x, 'create_post', side_effect=self.f.create).start()
         self.addCleanup(patch.stopall)
 
-    def run_fixture(self, evidence=None):
-        return self.f.runner.run(self.f.items, self.f.root, evidence or billing(), CONTEXT, NOW)
+    def run_fixture(self, evidence=None, **options):
+        return self.f.runner.run(self.f.items, self.f.root, evidence or billing(), CONTEXT, NOW, **options)
+
+    def measured_pilot(self, **overrides):
+        return {'post_id': '1000', 'balance_before_usd': '25', 'balance_after_usd': '24.5',
+                'evidence_sha256': 'b' * 64, **overrides}
+
+    def test_pilot_stops_after_durable_first_post_and_cannot_repost(self):
+        state = self.run_fixture(pilot=True)
+        self.assertFalse(state['complete'])
+        self.assertEqual(list(state['records']), [target.DATES[0]])
+        first = state['records'][target.DATES[0]]
+        self.assertEqual(first['state'], 'X_VERIFIED')
+        self.assertEqual(first['post_id'], '1000')
+        self.assertEqual(first['reserved_usd_after_pilot'], state['reserved_usd'])
+        self.upload.assert_called_once()
+        self.create.assert_called_once()
+        with self.assertRaisesRegex(ValueError, 'unused recovery state'):
+            self.run_fixture(pilot=True)
+        self.create.assert_called_once()
+
+    def test_following_dates_run_after_measured_pilot_cost_without_reposting(self):
+        self.run_fixture(pilot=True)
+        state = self.run_fixture(pilot_readback=self.measured_pilot())
+        self.assertTrue(state['complete'])
+        self.assertEqual(list(state['records']), target.DATES)
+        self.assertEqual([row['id'] for row in self.f.posts], [str(1000 + i) for i in range(16)])
+        self.assertEqual(self.create.call_count, 16)
+
+    def test_continuation_blocks_wrong_or_unaffordable_pilot_evidence(self):
+        self.run_fixture(pilot=True)
+        for readback, error in [(self.measured_pilot(post_id='5000'), 'verified pilot post'),
+                                (self.measured_pilot(evidence_sha256=''), 'billing evidence required'),
+                                (self.measured_pilot(balance_after_usd='25'), 'Invalid measured'),
+                                (self.measured_pilot(balance_after_usd='1'), 'Insufficient budget')]:
+            with self.subTest(error=error):
+                with self.assertRaisesRegex(ValueError, error):
+                    self.run_fixture(pilot_readback=readback)
+        self.create.assert_called_once()
+
+    def test_guaranteed_cap_reserves_full_pilot_budget_and_posts_only_once(self):
+        state = self.run_fixture(capped_pilot_billing(), pilot=True)
+        self.assertEqual(state['reserved_usd'], '25.000')
+        self.assertFalse(state['complete'])
+        self.assertEqual(list(state['records']), [target.DATES[0]])
+        self.upload.assert_called_once()
+        self.create.assert_called_once()
+        prior_requests = self.f.http.get.call_count
+        with self.assertRaisesRegex(ValueError, 'Official upload price required'):
+            self.run_fixture(capped_pilot_billing(), pilot_readback=self.measured_pilot())
+        self.assertEqual(self.f.http.get.call_count, prior_requests)
+        self.create.assert_called_once()
+
+    def test_invalid_cap_and_budget_overrun_stop_before_any_api_read(self):
+        overrides = [
+            {'amount_usd': '23.211'}, {'amount_usd': 'NaN'}, {'amount_usd': 'Infinity'},
+            {'amount_usd': '-.01'}, {'amount_usd': True}, {'amount_usd': None},
+            {'account_id': 'other'}, {'issue_date': target.DATES[1]}, {'max_uploads': 2},
+            {'max_uploads': True}, {'currency': 'EUR'}, {'endpoint': 'POST /2/tweets'},
+            {'basis': 'prepaid_balance'}, {'verified_at': '2026-12-24T00:00:00Z'},
+            {'source': {'url': 'https://console.x.com.example/', 'evidence_sha256': 'c' * 64}},
+            {'source': {'url': 'https://console.x.com/', 'evidence_sha256': ''}},
+        ]
+        for fields in overrides:
+            with self.subTest(fields=fields), self.assertRaises(ValueError):
+                self.run_fixture(capped_pilot_billing(**fields), pilot=True)
+        with self.assertRaisesRegex(ValueError, 'Official upload price required'):
+            self.run_fixture({**billing(), 'upload_unit_price_usd': None}, pilot=True)
+        self.f.http.get.assert_not_called()
+        self.upload.assert_not_called()
+        self.create.assert_not_called()
 
     def test_sixteen_dates_are_serial_and_remotely_verified(self):
         state = self.run_fixture()

@@ -4,8 +4,12 @@ on:
   workflow_dispatch:
     inputs:
       confirmation:
-        description: "Type PUBLISH-X-BACKFILL-2026-10-11 after Human Gate approval"
+        description: "Type the confirmed recovery token for this branch"
         required: true
+        type: string
+      recovery_billing:
+        description: "December price and OFF evidence (public references and hashes only)"
+        required: false
         type: string
 
 permissions:
@@ -27,7 +31,35 @@ env:
   CARD_PATH: automation_images/x_backfill/2026-10-11-x-card.png
 
 jobs:
+  publish-december-recovery:
+    if: github.ref == 'refs/heads/fix/x-recovery-20261226' && github.actor == github.repository_owner && github.triggering_actor == github.repository_owner && github.run_attempt == '1' && (inputs.confirmation == 'PUBLISH-X-PILOT-2026-12-10' || inputs.confirmation == 'CONTINUE-X-BACKFILL-2026-12')
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the existing X dependencies
+        run: python -m pip install Pillow requests requests-oauthlib
+      - name: Verify the exact prepared cards and source snapshots
+        run: python -m scripts.run_x_recovery_20261226 automation_images/x_recovery_20261226 --verify-only
+      - name: Reconcile and publish verified December issues in order
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RECOVERY_CONFIRMATION: ${{ inputs.confirmation }}
+          RECOVERY_BILLING: ${{ inputs.recovery_billing }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+        run: python -m scripts.run_x_recovery_20261226 automation_images/x_recovery_20261226
+
   publish-x-backfill:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
 
     steps:

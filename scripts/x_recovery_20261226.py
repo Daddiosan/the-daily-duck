@@ -12,7 +12,7 @@ import html
 import json
 import re
 from datetime import date, datetime, timedelta, timezone
-from decimal import Decimal
+from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -76,7 +76,16 @@ def validate_package(root: Path, expected_sha256: str):
     return items
 
 
-def validate_billing(evidence, now):
+def validate_billing_source(source):
+    parsed = urlsplit(source['url'])
+    require(parsed.scheme == 'https' and parsed.hostname in ('console.x.com', 'developer.x.com', 'docs.x.com'),
+            'Official billing source required')
+    evidence_hash = source.get('evidence_sha256')
+    require(isinstance(evidence_hash, str) and len(evidence_hash) == 64 and
+            all(c in '0123456789abcdef' for c in evidence_hash), 'Billing evidence hash missing')
+
+
+def validate_billing(evidence, now, *, pilot=False):
     require(evidence.get('account_id') == ACCOUNT, 'Billing account mismatch')
     require(evidence.get('auto_recharge') == 'OFF', 'Auto-recharge OFF unverified')
     require(evidence.get('confirmed_by') == 'Daddiosan', 'Human billing confirmation missing')
@@ -84,16 +93,29 @@ def validate_billing(evidence, now):
     require(evidence.get('credit_purchase_authorized') is False, 'Purchases forbidden')
     age = now - timestamp(evidence['verified_at'])
     require(timedelta(0) <= age <= timedelta(hours=24), 'Billing confirmation stale')
-    for field in ('upload_price_source', 'auto_recharge_source'):
-        source = evidence[field]
-        parsed = urlsplit(source['url'])
-        require(parsed.scheme == 'https' and parsed.hostname in ('console.x.com', 'developer.x.com', 'docs.x.com'),
-                'Official billing source required')
-        require(len(source['evidence_sha256']) == 64 and
-                all(c in '0123456789abcdef' for c in source['evidence_sha256']), 'Billing evidence hash missing')
-    unit = Decimal(str(evidence['upload_unit_price_usd']))
-    require(unit.is_finite() and unit >= 0, 'Upload price unknown/invalid')
-    return unit
+    validate_billing_source(evidence['auto_recharge_source'])
+    amount = evidence.get('upload_unit_price_usd')
+    if amount is not None:
+        validate_billing_source(evidence['upload_price_source'])
+    else:
+        cap = evidence.get('pilot_upload_cap')
+        require(pilot and isinstance(cap, dict), 'Official upload price required outside a capped pilot')
+        require(cap.get('issue_date') == DATES[0] and type(cap.get('max_uploads')) is int and cap['max_uploads'] == 1,
+                'Upload ceiling must be scoped to one upload for the first issue')
+        require(cap.get('endpoint') == 'POST /2/media/upload' and cap.get('currency') == 'USD' and
+                cap.get('account_id') == ACCOUNT, 'Upload ceiling scope mismatch')
+        require(cap.get('basis') == 'provider_guaranteed_all_in_per_request_maximum',
+                'A provider-guaranteed upload ceiling is required')
+        cap_age = now - timestamp(cap['verified_at'])
+        require(timedelta(0) <= cap_age <= timedelta(hours=24), 'Upload ceiling evidence stale')
+        validate_billing_source(cap['source'])
+        amount = cap.get('amount_usd')
+    try:
+        ceiling = Decimal(str(amount))
+    except InvalidOperation:
+        raise ValueError('Upload charge unknown or invalid') from None
+    require(ceiling.is_finite() and 0 <= ceiling <= CAP, 'Upload charge exceeds budget or is invalid')
+    return ceiling
 
 
 class GitHubState:
@@ -294,9 +316,9 @@ class Recovery:
                         int(previous['post_id']) < int(record['post_id']), 'Stored chronology mismatch')
             previous = record
 
-    def run(self, items, root, billing, context, now=None):
+    def run(self, items, root, billing, context, now=None, *, pilot=False, pilot_readback=None):
         now = now or datetime.now(timezone.utc)
-        unit = validate_billing(billing, now)
+        upload_ceiling = validate_billing(billing, now, pilot=pilot)
         require(validate_package(root, self.manifest_sha256) == items, 'Unvalidated execution inputs')
         require([v['issue_date'] for v in items] == DATES, 'Sixteen ascending dates required')
         runtime_guard(context)
@@ -311,16 +333,33 @@ class Recovery:
             require(isinstance(records, dict) and set(records).issubset(DATES), 'Unexpected state dates')
             require(all(record.get('state') == 'X_VERIFIED' for record in records.values()),
                     'Prior in-flight/unknown/HOLD record forbids automatic execution')
+            available = CAP - reserved
+            if pilot:
+                require(not records and pilot_readback is None, 'Pilot requires an unused recovery state')
+            if pilot_readback is not None:
+                first = records.get(DATES[0])
+                require(first is not None and first['post_id'] == pilot_readback.get('post_id'),
+                        'Billing readback must identify the verified pilot post')
+                evidence = pilot_readback.get('evidence_sha256', '')
+                require(len(evidence) == 64 and all(c in '0123456789abcdef' for c in evidence),
+                        'Saved pilot billing evidence required')
+                before = Decimal(str(pilot_readback['balance_before_usd']))
+                after = Decimal(str(pilot_readback['balance_after_usd']))
+                require(before.is_finite() and after.is_finite() and 0 < after < before <= CAP,
+                        'Invalid measured pilot balance decrease')
+                remaining_after_pilot = after - (reserved - Decimal(first['reserved_usd_after_pilot']))
+                available = min(available, remaining_after_pilot)
             seen_gap = False
             for day in DATES:
                 if day not in records:
                     seen_gap = True
                 else:
                     require(not seen_gap, 'State contains a newer issue before a missing issue')
-            remaining = len(DATES) - len(records)
-            worst_remaining = Decimal(2 * remaining + 1) * Decimal('.510') + remaining * (unit + Decimal('.205'))
-            require(reserved + worst_remaining <= CAP, 'Insufficient budget for the complete remaining queue')
-            for index, item in enumerate(items):
+            target_items = items[:1] if pilot else items
+            remaining = len(target_items) - len(records)
+            worst_remaining = Decimal(2 * remaining + 1) * Decimal('.510') + remaining * (upload_ceiling + Decimal('.205'))
+            require(worst_remaining <= available, 'Insufficient budget for the complete remaining queue')
+            for index, item in enumerate(target_items):
                 day = item['issue_date']
                 if day in records:
                     continue
@@ -355,7 +394,7 @@ class Recovery:
                             'Duplicate/newer post appeared after arming')
                     card = root / day / f'{day}-x-card.png'
                     require(sha256_file(card) == item['card']['sha256'], 'Card changed before upload')
-                    self.reserve(unit + Decimal('.200'))
+                    self.reserve(upload_ceiling + Decimal('.200'))
                     # Uncertain upload/create/save/readback leaves a durable
                     # POST_IN_FLIGHT record. It can never be resumed automatically.
                     media_id = publish_x.upload_image(card, self.auth)
@@ -372,6 +411,8 @@ class Recovery:
                 records[day] = verified
                 self.persist()  # Next date is unreachable until remote readback agrees.
             self.cross_check(items, records, self.scan())
-            self.state['complete'] = True
+            if pilot:
+                records[DATES[0]]['reserved_usd_after_pilot'] = self.state['reserved_usd']
+            self.state['complete'] = not pilot
             self.persist()
             return copy.deepcopy(self.state)
