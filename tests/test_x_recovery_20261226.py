@@ -2,6 +2,7 @@ import base64
 import copy
 import html
 import json
+import os
 import tempfile
 import unittest
 from datetime import datetime, timezone
@@ -9,6 +10,7 @@ from pathlib import Path
 from unittest.mock import Mock, patch
 
 import requests
+from scripts import run_x_recovery_20261226 as cli
 from scripts import x_recovery_20261226 as target
 
 
@@ -49,6 +51,16 @@ def unpriced_pilot_billing(**overrides):
         'issue_date': target.DATES[0], 'max_uploads': 1, 'max_posts': 1,
         'confirmed_prepaid_balance_usd': '25', 'upload_upper_bound_guaranteed': False,
         'owner_confirmation_sha256': 'd' * 64, **overrides,
+    }
+    return evidence
+
+
+def prepaid_continuation_billing(pilot_post_id='1000'):
+    evidence = billing()
+    for field in ('upload_unit_price_usd', 'upload_price_source', 'auto_recharge_source'):
+        evidence.pop(field)
+    evidence['prepaid_continuation'] = {
+        'pilot_post_id': pilot_post_id, 'owner_confirmation_sha256': 'd' * 64,
     }
     return evidence
 
@@ -166,6 +178,86 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(list(state['records']), target.DATES)
         self.assertEqual([row['id'] for row in self.f.posts], [str(1000 + i) for i in range(16)])
         self.assertEqual(self.create.call_count, 16)
+
+    def test_prepaid_continuation_skips_unmeasured_pilot_and_reserves_known_costs(self):
+        pilot = self.run_fixture(unpriced_pilot_billing(), pilot=True)['records'][target.DATES[0]]
+        self.upload.reset_mock()
+        self.create.reset_mock()
+        state = self.run_fixture(prepaid_continuation_billing())
+        records = state['records']
+        self.assertTrue(state['complete'])
+        self.assertEqual(list(records), target.DATES)
+        self.assertEqual(records[target.DATES[0]], pilot)
+        self.assertEqual(self.create.call_count, 15)
+        self.assertEqual([call.args[0].parent.name for call in self.upload.call_args_list], target.DATES[1:])
+        self.assertEqual([records[day]['post_id'] for day in target.DATES], [str(n) for n in range(1000, 1016)])
+        self.assertEqual(state['reserved_usd'], '20.675')
+        for day in target.DATES[1:]:
+            record = records[day]
+            self.assertEqual(record['upload_charge_status'], 'UNMEASURED_PREPAID_CONTINUATION')
+            self.assertFalse(record['upload_upper_bound_guaranteed'])
+            self.assertEqual(len(record['billing_evidence_sha256']), 64)
+            self.assertNotIn('measured_pilot_debit_usd', record)
+        with self.assertRaisesRegex(ValueError, 'cannot account for later unmeasured uploads'):
+            self.run_fixture(pilot_readback=self.measured_pilot())
+
+    def test_prepaid_continuation_requires_single_mode_consent_pilot_and_budget(self):
+        evidence = prepaid_continuation_billing()
+        with self.assertRaisesRegex(ValueError, 'requires the previously verified'):
+            self.run_fixture(evidence)
+        with self.assertRaisesRegex(ValueError, 'cannot start a pilot'):
+            self.run_fixture(evidence, pilot=True)
+        self.f.http.get.assert_not_called()
+        self.upload.assert_not_called()
+        self.run_fixture(unpriced_pilot_billing(), pilot=True)
+        self.f.http.get.reset_mock()
+        cases = [
+            (prepaid_continuation_billing('9999'), 'previously verified'),
+            ({**evidence, 'upload_unit_price_usd': '0'}, 'cannot claim a price'),
+            ({**evidence, 'pilot_readback': self.measured_pilot()}, 'cannot claim a price'),
+            ({**evidence, 'auto_recharge': 'ON'}, 'Auto-recharge OFF'),
+            ({**evidence, 'credit_purchase_authorized': True}, 'Purchases forbidden'),
+            ({**evidence, 'prepaid_continuation': {'pilot_post_id': '1000'}}, 'evidence hash missing'),
+        ]
+        for changed, reason in cases:
+            with self.subTest(reason=reason), self.assertRaisesRegex(ValueError, reason):
+                self.run_fixture(changed)
+        self.f.store.state['reserved_usd'] = '24'
+        with self.assertRaisesRegex(ValueError, 'Insufficient budget'):
+            self.run_fixture(evidence)
+        self.f.http.get.assert_not_called()
+        self.upload.assert_called_once()
+        self.create.assert_called_once()
+
+    def test_prepaid_continuation_retains_unknown_attempt_and_refuses_reexecution(self):
+        pilot = self.run_fixture(unpriced_pilot_billing(), pilot=True)['records'][target.DATES[0]]
+        self.create.side_effect = requests.Timeout('unknown result')
+        with self.assertRaises(requests.Timeout):
+            self.run_fixture(prepaid_continuation_billing())
+        records = self.f.store.state['records']
+        self.assertEqual(list(records), target.DATES[:2])
+        self.assertEqual(records[target.DATES[0]], pilot)
+        attempted = records[target.DATES[1]]
+        self.assertEqual(attempted['state'], 'POST_IN_FLIGHT')
+        self.assertEqual(attempted['upload_charge_status'], 'UNMEASURED_PREPAID_CONTINUATION')
+        with self.assertRaisesRegex(ValueError, 'in-flight/unknown'):
+            self.run_fixture(prepaid_continuation_billing())
+        self.assertEqual((self.create.call_count, self.upload.call_count), (2, 2))
+
+    def test_existing_dispatch_caller_accepts_explicit_prepaid_mode_without_a_readback(self):
+        billing_evidence = prepaid_continuation_billing()
+        env = {'GITHUB_REF': cli.RECOVERY_REF, 'GITHUB_WORKFLOW_REF': cli.WORKFLOW_REF,
+               'RECOVERY_CONFIRMATION': cli.CONTINUE, 'RECOVERY_BILLING': json.dumps(billing_evidence)}
+        with (patch.dict(os.environ, env, clear=True),
+              patch('sys.argv', ['run_x_recovery_20261226', str(self.f.root)]),
+              patch.object(cli, 'assemble_package', return_value=self.f.items),
+              patch.object(cli.publish_x, 'oauth'),
+              patch.object(target, 'Recovery') as engine):
+            engine.return_value.run.return_value = {'records': {}}
+            cli.main()
+        call = engine.return_value.run.call_args
+        self.assertEqual(call.args[2], billing_evidence)
+        self.assertEqual(call.kwargs, {'pilot': False, 'pilot_readback': None})
 
     def test_cross_check_reports_each_mismatch_for_the_issue(self):
         state = self.run_fixture(pilot=True)

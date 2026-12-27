@@ -1,7 +1,7 @@
 """December-only sequential recovery candidate. No implicit retries or billing changes.
 
-The caller must hold the normal X workflow concurrency group. This module has no
-live CLI: deployment/launch wiring remains gated while billing is unverified.
+The caller must hold the normal X workflow concurrency group. Billing is
+validated before the workflow can use the saved publication state.
 """
 from __future__ import annotations
 
@@ -97,6 +97,16 @@ def validate_billing(evidence, now, *, pilot=False):
     age = now - timestamp(evidence['verified_at'])
     require(timedelta(0) <= age <= timedelta(hours=24), 'Billing confirmation stale')
     measurement = evidence.get('pilot_measurement')
+    continuation = evidence.get('prepaid_continuation')
+    if continuation is not None:
+        require(not pilot and isinstance(continuation, dict), 'Prepaid continuation cannot start a pilot')
+        require(measurement is None and evidence.get('pilot_upload_cap') is None and
+                evidence.get('upload_unit_price_usd') is None and evidence.get('pilot_readback') is None,
+                'Prepaid continuation cannot claim a price, cap or measured debit')
+        validate_evidence_hash(continuation.get('owner_confirmation_sha256'))
+        # Only known charges are reserved locally in this mode. X draws
+        # unmeasured upload charges from the owner's prepaid credits.
+        return None
     if measurement is not None:
         require(pilot and isinstance(measurement, dict), 'Unpriced measurement is only allowed in a pilot')
         require(evidence.get('upload_unit_price_usd') is None and evidence.get('pilot_upload_cap') is None,
@@ -340,8 +350,9 @@ class Recovery:
     def run(self, items, root, billing, context, now=None, *, pilot=False, pilot_readback=None):
         now = now or datetime.now(timezone.utc)
         upload_ceiling = validate_billing(billing, now, pilot=pilot)
-        unpriced_pilot = upload_ceiling is None
-        known_upload_reserve = Decimal(0) if unpriced_pilot else upload_ceiling
+        unpriced_pilot = pilot and upload_ceiling is None
+        prepaid_continuation = billing.get('prepaid_continuation')
+        known_upload_reserve = Decimal(0) if upload_ceiling is None else upload_ceiling
         require(validate_package(root, self.manifest_sha256) == items, 'Unvalidated execution inputs')
         require([v['issue_date'] for v in items] == DATES, 'Sixteen ascending dates required')
         runtime_guard(context)
@@ -360,7 +371,15 @@ class Recovery:
             if pilot:
                 require(not records and pilot_readback is None, 'Pilot requires an unused recovery state')
             first = records.get(DATES[0])
-            if first and first.get('upload_charge_status') == 'UNMEASURED_PREPAID_PILOT':
+            if prepaid_continuation is not None:
+                require(first is not None and first.get('upload_charge_status') == 'UNMEASURED_PREPAID_PILOT' and
+                        first['post_id'] == prepaid_continuation.get('pilot_post_id'),
+                        'Prepaid continuation requires the previously verified unmeasured pilot ID')
+                require(pilot_readback is None, 'Prepaid continuation cannot use measured pilot evidence')
+            elif first and first.get('upload_charge_status') == 'UNMEASURED_PREPAID_PILOT':
+                require(not any(record.get('upload_charge_status') == 'UNMEASURED_PREPAID_CONTINUATION'
+                                for record in records.values()),
+                        'A pilot debit cannot account for later unmeasured uploads')
                 require(pilot_readback is not None, 'Unpriced pilot debit must be reconciled before continuation')
             if pilot_readback is not None:
                 require(first is not None and first['post_id'] == pilot_readback.get('post_id'),
@@ -431,6 +450,9 @@ class Recovery:
                         records[day].update(upload_charge_status='UNMEASURED_PREPAID_PILOT',
                                             upload_upper_bound_guaranteed=False,
                                             reserved_usd_before_pilot=str(reserved))
+                    elif prepaid_continuation is not None:
+                        records[day].update(upload_charge_status='UNMEASURED_PREPAID_CONTINUATION',
+                                            upload_upper_bound_guaranteed=False)
                     self.persist()
                     final_rows = self.scan()
                     final_matches = {v['issue_date']: article_rows(final_rows, v) for v in items}
@@ -455,6 +477,10 @@ class Recovery:
                         verified.update(upload_charge_status='UNMEASURED_PREPAID_PILOT',
                                         upload_upper_bound_guaranteed=False,
                                         reserved_usd_before_pilot=str(reserved))
+                    elif prepaid_continuation is not None:
+                        verified.update(upload_charge_status=records[day]['upload_charge_status'],
+                                        upload_upper_bound_guaranteed=False,
+                                        billing_evidence_sha256=records[day]['billing_evidence_sha256'])
                 if index:
                     previous = records[DATES[index - 1]]
                     require(timestamp(previous['created_at']) <= timestamp(verified['created_at']) and

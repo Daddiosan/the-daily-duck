@@ -62,8 +62,8 @@ def main():
         confirmation = env.get('RECOVERY_CONFIRMATION')
         recovery.require(confirmation in (PILOT, CONTINUE), 'Owner confirmation missing')
         billing = json.loads(env['RECOVERY_BILLING'])
-        pilot_readback = None if confirmation == PILOT else billing['pilot_readback']
-        if confirmation == CONTINUE:
+        pilot_readback = None if confirmation == PILOT else billing.get('pilot_readback')
+        if confirmation == CONTINUE and billing.get('prepaid_continuation') is None:
             recovery.require(isinstance(pilot_readback, dict), 'Pilot charge evidence required')
         items = assemble_package(args.cards, root)
         with requests.Session() as session:
