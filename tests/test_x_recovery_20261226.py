@@ -183,7 +183,29 @@ class RecoveryTests(unittest.TestCase):
         pilot = self.run_fixture(unpriced_pilot_billing(), pilot=True)['records'][target.DATES[0]]
         self.upload.reset_mock()
         self.create.reset_mock()
-        state = self.run_fixture(prepaid_continuation_billing())
+        self.f.http.get.reset_mock()
+        visible = 1
+
+        def timeline_before_indexing(url, **kwargs):
+            if url.endswith(f'/users/{target.ACCOUNT}/tweets'):
+                return Mock(status_code=200, json=Mock(return_value={
+                    'data': copy.deepcopy(self.f.posts[:visible]), 'meta': {'result_count': visible},
+                }))
+            return self.f.get(url, **kwargs)
+
+        def index_after_wait(seconds):
+            nonlocal visible
+            self.assertEqual(seconds, 45)
+            self.assertEqual(len(self.f.posts), visible + 1)
+            saved = self.f.store.state['records'][target.DATES[visible]]
+            self.assertEqual((saved['state'], saved['post_id']), ('X_VERIFIED', self.f.posts[visible]['id']))
+            visible += 1
+
+        self.f.http.get.side_effect = timeline_before_indexing
+        with patch.object(target.time, 'sleep', side_effect=index_after_wait) as wait:
+            state = self.run_fixture(prepaid_continuation_billing())
+        self.assertEqual(wait.call_count, 15)
+        self.assertEqual(self.f.http.get.call_count, 77)
         records = state['records']
         self.assertTrue(state['complete'])
         self.assertEqual(list(records), target.DATES)
@@ -232,8 +254,9 @@ class RecoveryTests(unittest.TestCase):
     def test_prepaid_continuation_retains_unknown_attempt_and_refuses_reexecution(self):
         pilot = self.run_fixture(unpriced_pilot_billing(), pilot=True)['records'][target.DATES[0]]
         self.create.side_effect = requests.Timeout('unknown result')
-        with self.assertRaises(requests.Timeout):
+        with patch.object(target.time, 'sleep') as wait, self.assertRaises(requests.Timeout):
             self.run_fixture(prepaid_continuation_billing())
+        wait.assert_not_called()
         records = self.f.store.state['records']
         self.assertEqual(list(records), target.DATES[:2])
         self.assertEqual(records[target.DATES[0]], pilot)

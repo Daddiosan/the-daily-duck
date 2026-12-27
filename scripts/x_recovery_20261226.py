@@ -11,6 +11,7 @@ import hashlib
 import html
 import json
 import re
+import time
 from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
@@ -27,6 +28,7 @@ ACCOUNT = '2086690259220471808'
 STATE_FILE = 'x_recovery_20261226.json'
 DATES = [(date(2026, 12, 10) + timedelta(days=i)).isoformat() for i in range(16)]
 CAP = Decimal('25')
+PREPAID_TIMELINE_SETTLE_SECONDS = 45
 
 
 def require(ok, message):
@@ -487,6 +489,10 @@ class Recovery:
                             int(previous['post_id']) < int(verified['post_id']), 'Post chronology mismatch')
                 records[day] = verified
                 self.persist()  # Next date is unreachable until remote readback agrees.
+                if prepaid_continuation is not None:
+                    # Direct lookup can succeed before the author timeline reflects
+                    # the new post. Delay the first scan, without retrying it.
+                    time.sleep(PREPAID_TIMELINE_SETTLE_SECONDS)
             self.cross_check(items, records, self.scan())
             if pilot:
                 records[DATES[0]]['reserved_usd_after_pilot'] = self.state['reserved_usd']
