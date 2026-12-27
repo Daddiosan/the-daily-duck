@@ -1,7 +1,17 @@
 {
   "account_id": "2086690259220471808",
   "manifest_sha256": "4d7453f02848b694346ebc8c73b13104f24791c4f44d6259824dee81bbb44d38",
-  "records": {},
+  "records": {
+    "2026-12-10": {
+      "automatic_retry_allowed": false,
+      "billing_evidence_sha256": "bf48c1d661f82a87543f25ba0059cc69c96e678e12b2d5984470d7038cb40f0a",
+      "issue_date": "2026-12-10",
+      "reserved_usd_before_pilot": "0.055",
+      "state": "POST_IN_FLIGHT",
+      "upload_charge_status": "UNMEASURED_PREPAID_PILOT",
+      "upload_upper_bound_guaranteed": false
+    }
+  },
   "reserved_usd": "0.565",
   "version": 1
 }
