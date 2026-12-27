@@ -445,6 +445,7 @@ def upload_image(
                     "tweet_image"
             },
             timeout=90,
+            allow_redirects=False,
         )
 
     if response.status_code not in (200, 201):
@@ -496,6 +497,7 @@ def create_post(
             "made_with_ai": True,
         },
         timeout=60,
+        allow_redirects=False,
     )
 
     if response.status_code not in (200, 201):

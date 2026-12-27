@@ -23,6 +23,7 @@ Also writes canonical_x_image_path into:
 from __future__ import annotations
 
 import json
+import math
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any
@@ -300,6 +301,8 @@ def draw_lines(
     fnt: ImageFont.FreeTypeFont,
     fill: str,
     line_height: int,
+    *,
+    emoji_font: ImageFont.FreeTypeFont | None = None,
 ) -> int:
     for line in lines:
         draw.text(
@@ -308,9 +311,38 @@ def draw_lines(
             font=fnt,
             fill=fill,
         )
+        if emoji_font is not None:
+            draw_recovery_emoji(draw, x, y, line, fnt, emoji_font, fill)
         y += line_height
 
     return y
+
+
+def draw_recovery_emoji(draw, x, y, line, primary, fallback, fill):
+    """Replace only three approved emoji cells; keep the original line metrics."""
+    boxes = []
+    missing = fallback.getmask('\U0010ffff')
+    for index, char in enumerate(line):
+        if char not in {'🐦', '🐒', '🧩'}:
+            continue
+        mask = fallback.getmask(char)
+        if mask.size == missing.size and bytes(mask) == bytes(missing):
+            raise ValueError('Recovery emoji font does not support the required glyph')
+        glyph = Image.frombytes('L', mask.size, bytes(mask))
+        ink = glyph.getbbox()
+        if ink is None:
+            raise ValueError('Recovery emoji glyph is empty')
+        glyph = glyph.crop(ink)
+        position = (x + primary.getlength(line[:index]), y)
+        left, top, right, bottom = draw.textbbox(position, char, font=primary)
+        box = (math.floor(left), math.floor(top), math.ceil(right), math.ceil(bottom))
+        width, height = box[2] - box[0], box[3] - box[1]
+        glyph.thumbnail((width, height), Image.Resampling.LANCZOS)
+        draw.rectangle((box[0], box[1], box[2] - 1, box[3] - 1), fill=CREAM)
+        draw.bitmap((box[0] + (width - glyph.width) // 2,
+                     box[1] + (height - glyph.height) // 2), glyph, fill=fill)
+        boxes.append(box)
+    return boxes
 
 
 def parse_issue_date(
@@ -1153,6 +1185,13 @@ def render_english_first_card(
         False,
     )
 
+    emoji_font = None
+    recovery_font_path = ready.get('recovery_emoji_font_path')
+    if recovery_font_path is not None:
+        if issue_date not in {'2026-12-24', '2026-12-25'}:
+            raise ValueError('Emoji recovery is restricted to the two approved issues')
+        emoji_font = ImageFont.truetype(str(recovery_font_path), size=teaser_font_size)
+
     teaser_lines = (
         wrap_words_by_pixels(
             draw,
@@ -1178,6 +1217,7 @@ def render_english_first_card(
         teaser_font,
         NAVY,
         42,
+        emoji_font=emoji_font,
     )
 
     # Source positioned above the footer.

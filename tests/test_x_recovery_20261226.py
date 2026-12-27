@@ -1,0 +1,353 @@
+import base64
+import copy
+import html
+import json
+import tempfile
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+from unittest.mock import Mock, patch
+
+import requests
+from scripts import x_recovery_20261226 as target
+
+
+NOW = datetime(2026, 12, 26, 14, 0, tzinfo=timezone.utc)
+CONTEXT = {'GITHUB_ACTIONS': 'true', 'GITHUB_REPOSITORY': target.REPOSITORY,
+           'GITHUB_ACTOR': 'Daddiosan', 'GITHUB_TRIGGERING_ACTOR': 'Daddiosan',
+           'GITHUB_RUN_ATTEMPT': '1'}
+
+
+def billing():
+    source = {'url': 'https://console.x.com/', 'evidence_sha256': 'a' * 64}
+    return {'account_id': target.ACCOUNT, 'auto_recharge': 'OFF',
+            'confirmed_by': 'Daddiosan', 'human_confirmation_reference': 'TEST_ONLY_NOT_REAL_CONFIRMATION',
+            'credit_purchase_authorized': False, 'verified_at': NOW.isoformat(),
+            'upload_unit_price_usd': '.005', 'upload_price_source': source,
+            'auto_recharge_source': source}
+
+
+class Store:
+    def __init__(self):
+        self.state = {'version': 1, 'manifest_sha256': 'manifest', 'account_id': target.ACCOUNT,
+                      'reserved_usd': '.055', 'records': {}}
+        self.saved = []
+        self.fail = None
+
+    def load(self):
+        return copy.deepcopy(self.state)
+
+    def save(self, value):
+        if self.fail and self.fail(value):
+            raise RuntimeError('CAS conflict or unknown save result')
+        self.saved.append(copy.deepcopy(value))
+        self.state = copy.deepcopy(value)
+
+
+class Fixture:
+    def __init__(self, root):
+        self.root, self.store = root, Store()
+        self.items, self.posts = [], []
+        self.http = Mock(spec=['get'])
+        self.http.get.side_effect = self.get
+        for day in target.DATES:
+            folder = root / day
+            folder.mkdir()
+            card = folder / f'{day}-x-card.png'
+            card.write_bytes(b'fixture image bytes')
+            url = f'https://www.thedailyduck.ai/ducks/{day}/'
+            self.items.append({'issue_date': day, 'article_url': url,
+                               'post_text': 'English fixture\n\n' + url,
+                               'card': {'sha256': target.sha256_file(card)}})
+        self.runner = target.Recovery(self.store, self.http, object(), 'manifest')
+
+    def row(self, index, media_id='999'):
+        item = self.items[index]
+        short = f'https://t.co/test{index}'
+        photo = f'https://t.co/photo{index}'
+        return {'id': str(1000 + index), 'author_id': target.ACCOUNT,
+                'created_at': f'2026-12-26T14:00:{index:02d}Z',
+                'text': html.escape(item['post_text'].replace(item['article_url'], short), quote=False) + ' ' + photo,
+                'entities': {'urls': [{'url': short, 'expanded_url': item['article_url']},
+                                     {'url': photo, 'expanded_url': f'https://x.com/TheDailyDuckAI/status/{1000+index}/photo/1',
+                                      'media_key': '3_' + media_id}]},
+                'attachments': {'media_keys': ['3_' + media_id]}}
+
+    def get(self, url, **kwargs):
+        if url == target.publish_x.ME_URL:
+            data = {'data': {'id': target.ACCOUNT}}
+        elif '/users/' in url:
+            data = {'data': copy.deepcopy(self.posts), 'meta': {'result_count': len(self.posts)}}
+        else:
+            row = next(p for p in self.posts if url.endswith('/' + p['id']))
+            data = {'data': copy.deepcopy(row), 'includes': {'media': [
+                {'media_key': row['attachments']['media_keys'][0], 'type': 'photo'}]}}
+        return Mock(status_code=200, json=Mock(return_value=data))
+
+    def upload(self, card, auth):
+        day = card.parent.name
+        self.assert_durable(day)
+        return '999'
+
+    def assert_durable(self, day):
+        assert self.store.state['records'][day]['state'] == 'POST_IN_FLIGHT'
+        assert self.store.saved
+
+    def create(self, text, media_id, auth):
+        index = next(i for i, item in enumerate(self.items) if item['post_text'] == text)
+        assert len(self.posts) == index
+        self.assert_durable(self.items[index]['issue_date'])
+        self.posts.append(self.row(index, media_id))
+        return self.posts[-1]['id'], {'data': {'id': self.posts[-1]['id']}}
+
+
+class RecoveryTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.f = Fixture(Path(self.temp.name))
+        self.package = patch.object(target, 'validate_package', return_value=self.f.items).start()
+        self.gh = patch.object(target.operations, 'github_api', return_value={'state': 'disabled_manually'}).start()
+        self.upload = patch.object(target.publish_x, 'upload_image', side_effect=self.f.upload).start()
+        self.create = patch.object(target.publish_x, 'create_post', side_effect=self.f.create).start()
+        self.addCleanup(patch.stopall)
+
+    def run_fixture(self, evidence=None):
+        return self.f.runner.run(self.f.items, self.f.root, evidence or billing(), CONTEXT, NOW)
+
+    def test_sixteen_dates_are_serial_and_remotely_verified(self):
+        state = self.run_fixture()
+        self.assertTrue(state['complete'])
+        self.assertEqual(list(state['records']), target.DATES)
+        self.assertEqual([r['post_id'] for r in state['records'].values()], [str(1000+i) for i in range(16)])
+        self.assertEqual(self.upload.call_count, 16)
+        self.assertEqual(self.create.call_count, 16)
+        self.assertLessEqual(float(state['reserved_usd']), 25)
+        # 33 complete two-request scans + 16 individual post readbacks. Never
+        # repeat the final scan once per remaining issue.
+        self.assertEqual(self.f.http.get.call_count, 82)
+        # Every new API post was preceded by persisted IN_FLIGHT and followed by
+        # verified persistence before the next day (fixture asserts at each write).
+        for index in range(1, 16):
+            armed = next(v for v in self.f.store.saved
+                         if v['records'].get(target.DATES[index], {}).get('state') == 'POST_IN_FLIGHT')
+            self.assertEqual(armed['records'][target.DATES[index-1]]['state'], 'X_VERIFIED')
+
+    def test_billing_unknown_on_wrong_account_stale_or_invalid_stops_without_network(self):
+        changes = [('auto_recharge', 'ON'), ('auto_recharge', 'UNVERIFIED'),
+                   ('upload_unit_price_usd', None), ('upload_unit_price_usd', 'NaN'),
+                   ('upload_unit_price_usd', '-1'), ('account_id', 'other'),
+                   ('credit_purchase_authorized', True), ('verified_at', '2026-12-24T00:00:00Z')]
+        for key, value in changes:
+            with self.subTest(key=key, value=value):
+                evidence = billing(); evidence[key] = value
+                with self.assertRaises(Exception):
+                    self.run_fixture(evidence)
+                self.f.http.get.assert_not_called()
+                self.upload.assert_not_called()
+
+    def test_missing_date_or_reversed_input_stops(self):
+        original = list(self.f.items)
+        for items in (original[:-1], list(reversed(original))):
+            self.f.items = items
+            self.package.return_value = items
+            with self.assertRaises(ValueError):
+                self.run_fixture()
+        self.upload.assert_not_called()
+        self.f.http.get.assert_not_called()
+
+    def test_remote_state_reservation_failure_stops_before_api(self):
+        self.f.store.fail = lambda state: True
+        with self.assertRaises(RuntimeError):
+            self.run_fixture()
+        self.f.http.get.assert_not_called()
+        self.upload.assert_not_called()
+
+    def test_arm_save_conflict_stops_before_upload(self):
+        self.f.store.fail = lambda state: bool(state['records'])
+        with self.assertRaises(RuntimeError):
+            self.run_fixture()
+        self.upload.assert_not_called()
+
+    def test_unknown_upload_or_create_never_retries(self):
+        for which in ('upload', 'create'):
+            with self.subTest(stage=which):
+                self.f.store = Store(); self.f.runner.store = self.f.store
+                self.upload.reset_mock(); self.create.reset_mock()
+                self.upload.side_effect = self.f.upload
+                self.create.side_effect = self.f.create
+                getattr(self, which).side_effect = requests.Timeout('unknown result')
+                with self.assertRaises(requests.Timeout):
+                    self.run_fixture()
+                self.assertEqual(self.f.store.state['records'][target.DATES[0]]['state'], 'POST_IN_FLIGHT')
+                calls = (self.upload.call_count, self.create.call_count, self.f.http.get.call_count)
+                with self.assertRaises(ValueError):
+                    self.run_fixture()
+                self.assertEqual((self.upload.call_count, self.create.call_count, self.f.http.get.call_count), calls)
+
+    def test_post_success_then_save_failure_stops_next_day_and_rerun(self):
+        self.f.store.fail = lambda state: any('post_id' in r for r in state['records'].values())
+        with self.assertRaises(RuntimeError):
+            self.run_fixture()
+        self.assertEqual(self.create.call_count, 1)
+        with self.assertRaises(ValueError):
+            self.run_fixture()
+        self.assertEqual(self.create.call_count, 1)
+
+    def test_verified_save_failure_keeps_remote_inflight(self):
+        self.f.store.fail = lambda state: any(r['state'] == 'X_VERIFIED' for r in state['records'].values())
+        with self.assertRaises(RuntimeError):
+            self.run_fixture()
+        self.assertEqual(self.create.call_count, 1)
+        self.assertEqual(self.f.store.state['records'][target.DATES[0]]['state'], 'POST_IN_FLIGHT')
+
+    def test_readback_text_or_media_mismatch_stops_next_date(self):
+        original = self.f.create
+        def create_wrong(*args):
+            result = original(*args)
+            entities = self.f.posts[-1]['entities']['urls']
+            self.f.posts[-1]['text'] = 'Wrong text ' + entities[0]['url'] + ' ' + entities[1]['url']
+            return result
+        self.create.side_effect = create_wrong
+        with self.assertRaisesRegex(ValueError, 'text mismatch'):
+            self.run_fixture()
+        self.assertEqual(self.create.call_count, 1)
+
+    def test_readback_unescapes_authored_special_characters_with_photo_suffix(self):
+        self.f.items[0]['post_text'] = 'Birds & frogs < nature > puzzles\n\n' + self.f.items[0]['article_url']
+        self.assertTrue(self.run_fixture()['complete'])
+
+    def test_malformed_or_wrong_media_url_entity_stops(self):
+        row = self.f.row(0)
+        row['entities']['urls'][0]['url'] = ''
+        with self.assertRaises(ValueError):
+            target.normalized_post_text(row)
+        row = self.f.row(0)
+        row['entities']['urls'][1]['expanded_url'] = 'https://x.com/other/status/987654/photo/1'
+        with self.assertRaises(ValueError):
+            target.normalized_post_text(row)
+
+    def test_newer_existing_issue_stops_before_older_upload(self):
+        self.f.posts = [self.f.row(1)]
+        with self.assertRaisesRegex(ValueError, 'newer'):
+            self.run_fixture()
+        self.upload.assert_not_called()
+
+    def test_next_day_outside_target_range_also_blocks_older_upload(self):
+        row = self.f.row(0)
+        row['entities']['urls'][0]['expanded_url'] = 'https://www.thedailyduck.ai/ducks/2026-12-26/'
+        self.f.posts = [row]
+        with self.assertRaisesRegex(ValueError, 'newer'):
+            self.run_fixture()
+        self.upload.assert_not_called()
+
+    def test_existing_first_issue_records_id_without_reposting(self):
+        self.f.posts = [self.f.row(0)]
+        with self.assertRaisesRegex(ValueError, 'image reconciliation'):
+            self.run_fixture()
+        self.upload.assert_not_called()
+        self.assertEqual(self.f.store.state['records'][target.DATES[0]]['post_id'], '1000')
+
+    def test_incomplete_or_rate_limited_history_stops(self):
+        for payload, status in [({'data': [], 'meta': {'result_count': 0, 'next_token': 'more'}}, 200),
+                                ({'data': [], 'meta': {'result_count': 1}}, 200),
+                                ({'errors': {'partial': True}}, 200), ({}, 429)]:
+            with self.subTest(payload=payload, status=status):
+                self.f.store = Store(); self.f.runner.store = self.f.store
+                self.f.http.get.side_effect = [self.f.get(target.publish_x.ME_URL),
+                                              Mock(status_code=status, json=Mock(return_value=payload))]
+                with self.assertRaises(ValueError):
+                    self.run_fixture()
+                self.upload.assert_not_called()
+
+    def test_budget_exhaustion_stops_before_upload(self):
+        self.f.store.state['reserved_usd'] = '24.6'
+        with self.assertRaises(ValueError):
+            self.run_fixture()
+        self.upload.assert_not_called()
+
+    def test_entire_queue_must_fit_budget_before_first_api_read(self):
+        evidence = billing(); evidence['upload_unit_price_usd'] = '.50'
+        with self.assertRaisesRegex(ValueError, 'complete remaining queue'):
+            self.run_fixture(evidence)
+        self.f.http.get.assert_not_called()
+        self.upload.assert_not_called()
+
+    def test_runtime_owner_normal_hold_and_rerun_guards(self):
+        for key, value in [('GITHUB_ACTIONS', 'false'), ('GITHUB_ACTOR', 'other'),
+                           ('GITHUB_RUN_ATTEMPT', '2'), ('GITHUB_REPOSITORY', 'other/repo')]:
+            context = dict(CONTEXT); context[key] = value
+            with self.assertRaises(ValueError):
+                target.runtime_guard(context)
+        self.gh.return_value = {'state': 'active'}
+        with self.assertRaises(ValueError):
+            target.runtime_guard(CONTEXT)
+
+    def test_shortened_urls_and_query_variants_match(self):
+        row = self.f.row(0)
+        row['entities']['urls'][0]['expanded_url'] = 'https://thedailyduck.ai/ducks/2026-12-10?x=1'
+        self.assertEqual(target.article_rows([row], self.f.items[0]), [row])
+        del row['entities']['urls'][0]['expanded_url']
+        with self.assertRaises(ValueError):
+            target.article_rows([row], self.f.items[0])
+
+    def test_duplicate_posts_block(self):
+        rows = [self.f.row(0), self.f.row(0)]
+        rows[1]['id'] = '2000'
+        with self.assertRaises(ValueError):
+            target.article_rows(rows, self.f.items[0])
+
+
+class GitHubStateTests(unittest.TestCase):
+    def test_fixed_isolated_path_and_cas_readback(self):
+        state = {'version': 1}
+        encoded = base64.b64encode(json.dumps(state).encode()).decode()
+        store = target.GitHubState()
+        with patch.object(target.operations, 'github_api', side_effect=[
+                {'type': 'file', 'sha': 'old', 'content': encoded},
+                {'content': {'sha': 'new'}},
+                {'type': 'file', 'sha': 'new', 'content': encoded}]) as api:
+            self.assertEqual(store.load(), state)
+            store.save(state)
+            self.assertEqual(api.call_args_list[1].args[1]['sha'], 'old')
+            for call in api.call_args_list:
+                self.assertIn('/x_recovery_20261226.json', call.args[0])
+                self.assertNotIn('/operations.json', call.args[0])
+
+    def test_cas_error_unknown_response_and_wrong_readback_stop(self):
+        for response in (RuntimeError('409 conflict'), {}, {'content': {'sha': 'new'}}):
+            store = target.GitHubState(); store.sha = 'old'
+            with patch.object(target.operations, 'github_api', side_effect=[response, {}]):
+                with self.assertRaises(Exception):
+                    store.save({'version': 1})
+
+
+class ExistingXTransportTests(unittest.TestCase):
+    def test_upload_and_create_refuse_redirect_without_second_request(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            card = Path(temporary) / 'card.png'; card.write_bytes(b'image')
+            for operation in ('upload', 'create'):
+                with self.subTest(operation=operation):
+                    with patch.object(target.publish_x.requests, 'post', return_value=Mock(
+                            status_code=307, text='redirect refused')) as post:
+                        with self.assertRaises(RuntimeError):
+                            if operation == 'upload':
+                                target.publish_x.upload_image(card, object())
+                            else:
+                                target.publish_x.create_post('approved text', '999', object())
+                        self.assertEqual(post.call_count, 1)
+                        self.assertFalse(post.call_args.kwargs['allow_redirects'])
+
+    def test_upload_and_create_success_keep_existing_payloads(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            card = Path(temporary) / 'card.png'; card.write_bytes(b'image')
+            with patch.object(target.publish_x.requests, 'post', return_value=Mock(
+                    status_code=201, json=Mock(return_value={'data': {'id': '999'}}))) as post:
+                self.assertEqual(target.publish_x.upload_image(card, object()), '999')
+                self.assertEqual(target.publish_x.create_post('approved text', '999', object())[0], '999')
+                self.assertEqual(post.call_args.kwargs['json']['media']['media_ids'], ['999'])
+                self.assertTrue(post.call_args.kwargs['json']['made_with_ai'])
+
+
+if __name__ == '__main__':
+    unittest.main()
