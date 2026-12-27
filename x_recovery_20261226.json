@@ -16,12 +16,15 @@
       "upload_upper_bound_guaranteed": false
     },
     "2026-12-11": {
-      "automatic_retry_allowed": false,
+      "article_url": "https://www.thedailyduck.ai/ducks/2026-12-11/",
       "billing_evidence_sha256": "68c4a65d34904b0a9e5e5a1547a67af3937daa6908b2b30c1556cc82622c89c0",
+      "card_sha256": "8b2428dbebf39b937c767e4c76ae1a33dbf6e035dd0baa71e5ffe3706cbaf81b",
+      "created_at": "2026-12-27T11:05:58.000Z",
       "issue_date": "2026-12-11",
-      "media_id": "2137142937150443520",
+      "media_key": "3_2137142937150443520",
       "post_id": "2137142944951902339",
-      "state": "POST_IN_FLIGHT",
+      "post_url": "https://x.com/i/web/status/2137142944951902339",
+      "state": "X_VERIFIED",
       "upload_charge_status": "UNMEASURED_PREPAID_CONTINUATION",
       "upload_upper_bound_guaranteed": false
     }
