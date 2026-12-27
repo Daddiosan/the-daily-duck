@@ -325,10 +325,13 @@ class Recovery:
                 continue
             record = records[day]
             matches = article_rows(rows, item)
-            require(len(matches) == 1 and matches[0]['id'] == record['post_id'] and
-                    matches[0]['created_at'] == record['created_at'] and
-                    record['issue_date'] == day and record['article_url'] == item['article_url'] and
-                    record['card_sha256'] == item['card']['sha256'], 'Git/X publication state mismatch')
+            mismatch = f'Git/X publication state mismatch for {day}'
+            require(len(matches) == 1, f'{mismatch}: {len(matches)} timeline matches for article URL')
+            require(matches[0]['id'] == record['post_id'], f'{mismatch}: timeline post ID')
+            require(matches[0]['created_at'] == record['created_at'], f'{mismatch}: timeline created_at')
+            require(record['issue_date'] == day, f'{mismatch}: stored issue date')
+            require(record['article_url'] == item['article_url'], f'{mismatch}: stored article URL')
+            require(record['card_sha256'] == item['card']['sha256'], f'{mismatch}: stored card SHA-256')
             if previous:
                 require(timestamp(previous['created_at']) <= timestamp(record['created_at']) and
                         int(previous['post_id']) < int(record['post_id']), 'Stored chronology mismatch')

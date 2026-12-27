@@ -167,6 +167,48 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual([row['id'] for row in self.f.posts], [str(1000 + i) for i in range(16)])
         self.assertEqual(self.create.call_count, 16)
 
+    def test_cross_check_reports_each_mismatch_for_the_issue(self):
+        state = self.run_fixture(pilot=True)
+        day = target.DATES[0]
+        record = state['records'][day]
+        row = self.f.posts[0]
+        cases = [
+            ('0 timeline matches', record, []),
+            ('timeline post ID', record, [dict(row, id='2000')]),
+            ('timeline created_at', record, [dict(row, created_at='2026-12-26T14:00:01Z')]),
+            ('stored issue date', dict(record, issue_date=target.DATES[1]), [row]),
+            ('stored article URL', dict(record, article_url='https://www.thedailyduck.ai/'), [row]),
+            ('stored card SHA-256', dict(record, card_sha256='0' * 64), [row]),
+        ]
+        for reason, stored, rows in cases:
+            with self.subTest(reason=reason):
+                with self.assertRaisesRegex(ValueError, f'for {day}: {reason}'):
+                    self.f.runner.cross_check(self.f.items, {day: stored}, rows)
+        with self.assertRaisesRegex(ValueError, 'Multiple posts for one article'):
+            self.f.runner.cross_check(self.f.items, {day: record}, [row, dict(row, id='2000')])
+
+    def test_missing_pilot_from_timeline_keeps_verified_record_without_reposting(self):
+        get = self.f.get
+
+        def missing_from_timeline(url, **kwargs):
+            if url.endswith(f'/users/{target.ACCOUNT}/tweets'):
+                return Mock(status_code=200, json=Mock(return_value={'meta': {'result_count': 0}}))
+            return get(url, **kwargs)
+
+        self.f.http.get.side_effect = missing_from_timeline
+        with self.assertRaisesRegex(ValueError, '0 timeline matches'):
+            self.run_fixture(unpriced_pilot_billing(), pilot=True)
+        first = copy.deepcopy(self.f.store.state['records'][target.DATES[0]])
+        self.assertEqual((first['state'], first['post_id']), ('X_VERIFIED', '1000'))
+        with self.assertRaisesRegex(ValueError, '0 timeline matches'):
+            self.run_fixture(pilot_readback=self.measured_pilot())
+        records = self.f.store.state['records']
+        self.assertEqual(list(records), [target.DATES[0]])
+        for field in ('state', 'post_id', 'created_at', 'article_url', 'media_key', 'card_sha256'):
+            self.assertEqual(records[target.DATES[0]][field], first[field])
+        self.upload.assert_called_once()
+        self.create.assert_called_once()
+
     def test_continuation_blocks_wrong_or_unaffordable_pilot_evidence(self):
         self.run_fixture(pilot=True)
         for readback, error in [(self.measured_pilot(post_id='5000'), 'verified pilot post'),
