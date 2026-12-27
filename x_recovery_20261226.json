@@ -201,6 +201,7 @@
       "automatic_retry_allowed": false,
       "billing_evidence_sha256": "68c4a65d34904b0a9e5e5a1547a67af3937daa6908b2b30c1556cc82622c89c0",
       "issue_date": "2026-12-25",
+      "media_id": "2137147436086824960",
       "state": "POST_IN_FLIGHT",
       "upload_charge_status": "UNMEASURED_PREPAID_CONTINUATION",
       "upload_upper_bound_guaranteed": false
