@@ -41,6 +41,18 @@ def capped_pilot_billing(**overrides):
     return evidence
 
 
+def unpriced_pilot_billing(**overrides):
+    evidence = billing()
+    for field in ('upload_unit_price_usd', 'upload_price_source', 'auto_recharge_source'):
+        evidence.pop(field)
+    evidence['pilot_measurement'] = {
+        'issue_date': target.DATES[0], 'max_uploads': 1, 'max_posts': 1,
+        'confirmed_prepaid_balance_usd': '25', 'upload_upper_bound_guaranteed': False,
+        'owner_confirmation_sha256': 'd' * 64, **overrides,
+    }
+    return evidence
+
+
 class Store:
     def __init__(self):
         self.state = {'version': 1, 'manifest_sha256': 'manifest', 'account_id': target.ACCOUNT,
@@ -197,6 +209,47 @@ class RecoveryTests(unittest.TestCase):
         self.f.http.get.assert_not_called()
         self.upload.assert_not_called()
         self.create.assert_not_called()
+
+    def test_unpriced_pilot_records_unknown_before_upload_and_stops(self):
+        def upload(card, auth):
+            record = self.f.store.state['records'][target.DATES[0]]
+            self.assertEqual(record['upload_charge_status'], 'UNMEASURED_PREPAID_PILOT')
+            self.assertIs(record['upload_upper_bound_guaranteed'], False)
+            return self.f.upload(card, auth)
+        self.upload.side_effect = upload
+        state = self.run_fixture(unpriced_pilot_billing(), pilot=True)
+        self.assertEqual(list(state['records']), [target.DATES[0]])
+        self.assertFalse(state['complete'])
+        self.assertEqual(state['records'][target.DATES[0]]['upload_charge_status'], 'UNMEASURED_PREPAID_PILOT')
+        with self.assertRaisesRegex(ValueError, 'debit must be reconciled'):
+            self.run_fixture()
+        self.upload.assert_called_once()
+        self.create.assert_called_once()
+
+    def test_unpriced_pilot_is_rejected_for_other_dates_or_ambiguous_consent(self):
+        cases = [{'max_uploads': 2}, {'max_uploads': True}, {'max_posts': 0},
+                 {'issue_date': target.DATES[1]}, {'owner_confirmation_sha256': ''},
+                 {'upload_upper_bound_guaranteed': True}, {'confirmed_prepaid_balance_usd': '500'}]
+        for fields in cases:
+            with self.subTest(fields=fields), self.assertRaises(ValueError):
+                self.run_fixture(unpriced_pilot_billing(**fields), pilot=True)
+        with self.assertRaisesRegex(ValueError, 'only allowed in a pilot'):
+            self.run_fixture(unpriced_pilot_billing())
+        self.f.http.get.assert_not_called()
+        self.upload.assert_not_called()
+
+    def test_real_unpriced_pilot_debit_is_counted_once_before_continuation(self):
+        self.run_fixture(unpriced_pilot_billing(), pilot=True)
+        measured = self.measured_pilot(balance_after_usd='22.50')
+        state = self.run_fixture(pilot_readback=measured)
+        self.assertTrue(state['complete'])
+        first = state['records'][target.DATES[0]]
+        self.assertEqual(first['reserved_usd_after_pilot'], '2.555')
+        self.assertEqual(first['measured_pilot_debit_usd'], '2.50')
+        self.assertEqual(self.create.call_count, 16)
+        with self.assertRaisesRegex(ValueError, 'cannot change'):
+            self.run_fixture(pilot_readback=self.measured_pilot(balance_after_usd='24.90'))
+        self.assertEqual(self.create.call_count, 16)
 
     def test_sixteen_dates_are_serial_and_remotely_verified(self):
         state = self.run_fixture()
