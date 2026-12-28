@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-27",
   "generated_at": "2026-12-27T15:43:33.949736+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-27/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 2,
+  "selected_image_concept": {
+    "number": 2,
+    "title_en": "THE COLONY GROWTH SPURT",
+    "concept_en": "A playful upward-growth scene in which bees move through a series of oversized flower forms toward a flourishing colony, while the Daily Duck mascot encourages them from below.",
+    "composition_en": "Landscape composition with a clear diagonal movement from lower left to upper right. Show the duck at the lower edge as a cheerful guide, looking upward and gesturing toward a rising stream of bees. The bees travel through large, colorful flower shapes that become more abundant toward the top, ending at a visibly fuller but natural-looking colony. The flowers and growth path are an illustrative metaphor, not a literal scientific chart. Use crisp shapes, soft gradients, bright spring colors, and a spacious modern editorial layout without numbers or text.",
+    "generation_prompt_en": "Create one publishable landscape editorial illustration about improved nutrition helping bee colonies flourish. Show the recognizable Daily Duck mascot at the lower left: friendly yellow duck, orange beak, large dark glossy eyes, small feather tuft, warm approachable smile. Create a dynamic diagonal flow of cheerful honeybees traveling upward through increasingly abundant colorful flowers toward a fuller healthy bee colony at the upper right. Use the upward journey as a visual metaphor for colony growth, not as a literal graph. Clean modern art direction, premium editorial illustration, bright spring palette, soft sunlight, strong focal point, balanced negative space, charming but sophisticated. Do not add numbers, charts, labels, logos, watermarks, UI, readable text, or headline copy.",
+    "alt_en": "A cheerful yellow duck guides a rising stream of honeybees through abundant flowers toward a flourishing colony.",
+    "title_ja": "群れの成長スパート",
+    "concept_ja": "栄養によってミツバチの群れが大きく健やかに育つイメージを、花の間を上向きに進むミツバチの流れで表現する、躍動感のあるコンセプトです。",
+    "composition_ja": "横長の構図で、左下から右上へ視線が流れる明快な斜めの動きを作ります。左下には、黄色い体、オレンジ色のくちばし、大きく艶のある黒い目、小さな羽毛の房、明るい表情を備えたアヒルを案内役として配置します。ミツバチは、上に進むほど数が増える大きく色鮮やかな花の形の間を飛び、右上のより充実した自然な群れへ向かいます。成長の道筋は科学グラフではなく、イラスト上の比喩として描きます。",
+    "alt_ja": "明るい黄色いアヒルに導かれ、ミツバチの流れが豊かな花々を抜けて健やかな群れへ向かっている。"
+  },
+  "selected_image_number": 2,
+  "selected_title_number": 2,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "SMALL DIET, BIG BUZZ",
+  "final_selection_reply": "2",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-28T01:00:31.421527+00:00"
 }
