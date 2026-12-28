@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-28",
   "generated_at": "2026-12-28T04:26:27.006107+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-28/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 2,
+  "selected_image_concept": {
+    "number": 2,
+    "title_en": "Coastal Splash of Laughter",
+    "concept_en": "The yellow duck floating gracefully on gentle ocean waves near a friendly dolphin leaping playfully into the sunlight.",
+    "composition_en": "A panoramic marine setting under a bright clear sky. On the left side of the frame, the iconic yellow duck floats calmly on sparkling turquoise water, tilting its head toward the right with a beaming expression. In the center mid-ground, a bottlenose dolphin emerges gracefully above the water surface with a playful splash, capturing a moment of pure shared happiness between sea and sky. Bright, clean color palette with warm daylight reflections.",
+    "generation_prompt_en": "A high-end editorial photo of a friendly iconic yellow duck with orange beak and glossy dark eyes floating serenely on calm turquoise ocean water, while a joyful bottlenose dolphin gracefully arcs above the sea surface next to it, catching bright sunlight and water splashes, wide landscape framing, warm daylight, clean modern visual style, clear sky background, no logos, no text.",
+    "alt_en": "The Daily Duck mascot floating on calm turquoise sea water as a happy dolphin leaps playfully nearby.",
+    "title_ja": "沿岸の水しぶきと歓声",
+    "concept_ja": "穏やかな波に浮かぶ黄色いあひると、陽光の中で楽しげにジャンプするフレンドリーなイルカの出会い。",
+    "composition_ja": "快晴の空の下でのパノラマ的な海の風景。画面左側では黄色いあひるが輝くターコイズブルーの海面に浮かび、右側のイルカに向かって微笑みかけています。中央中景ではハンドウイルカが水しぶきを上げて優雅に跳ね上がり、海と空に広がる共有された喜びの瞬間を捉えています。明るく清潔感のあるカラーパレット。",
+    "alt_ja": "穏やかなターコイズブルーの海に浮かぶアヒルの横で、楽しそうに跳ねるイルカ。"
+  },
+  "selected_image_number": 2,
+  "selected_title_number": 2,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "MAKING SOUND WAVES OF JOY",
+  "final_selection_reply": "2",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-28T15:59:22.669940+00:00"
 }
