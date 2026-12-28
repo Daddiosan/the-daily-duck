@@ -645,9 +645,9 @@
   "x_card_language": "en",
   "x_card_hero_height_px": 930,
   "x_posted": true,
-  "x_posted_at": "2026-12-28T01:02:07.882263+00:00",
-  "x_post_id": "2137353367555019090",
-  "x_post_url": "https://x.com/i/web/status/2137353367555019090",
+  "x_posted_at": "2026-12-28T01:47:49.391184+00:00",
+  "x_post_id": "2137364859595411857",
+  "x_post_url": "https://x.com/i/web/status/2137364859595411857",
   "x_media_id": "2137353365311074304",
   "x_language_policy": {
     "primary_language": "en",
@@ -659,5 +659,6 @@
     ],
     "max_weighted_length": 280,
     "weighted_length": 127
-  }
+  },
+  "replaced_original_x_post_id": "2137353367555019090"
 }

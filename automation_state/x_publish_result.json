@@ -1,10 +1,10 @@
 {
   "action": "X_POSTED",
-  "at": "2026-12-28T01:02:07.883571+00:00",
+  "at": "2026-12-28T01:47:49.391184+00:00",
   "issue_date": "2026-12-27",
-  "x_post_id": "2137353367555019090",
-  "x_post_url": "https://x.com/i/web/status/2137353367555019090",
-  "x_media_id": "2137353365311074304",
+  "x_post_id": "2137364859595411857",
+  "x_post_url": "https://x.com/i/web/status/2137364859595411857",
+  "x_media_id": "2137364857053757440",
   "image_path": "automation_images/x/2026-12-27-x-card.png",
   "post_text": "Scientists found missing nutrients that boost bee colonies up to 15-fold! A sweet win for pollinators.\n\nhttps://www.thedailyduck.ai/ducks/2026-12-27/",
   "language_policy": {
@@ -18,13 +18,5 @@
     "max_weighted_length": 280,
     "weighted_length": 127
   },
-  "response": {
-    "data": {
-      "edit_history_tweet_ids": [
-        ""
-      ],
-      "id": "2137353367555019090",
-      "text": "Scientists found missing nutrients that boost bee colonies up to 15-fold! A sweet win for pollinators.\n\nhttps://t.co/hJusHRyV5y https://t.co/dWiGAdz4zF"
-    }
-  }
+  "replaced_original_x_post_id": "2137353367555019090"
 }
