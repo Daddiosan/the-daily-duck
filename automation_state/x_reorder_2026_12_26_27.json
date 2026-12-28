@@ -1,5 +1,5 @@
 {
-  "state": "PREPARED",
+  "state": "DELETE_ARMED",
   "issue26": "2026-12-26",
   "issue27": "2026-12-27",
   "old27_id": "2137353367555019090",
@@ -27,5 +27,6 @@
     "scan_start": "2026-12-25T00:00:00Z"
   },
   "at": "2026-12-28T01:47:32.634410+00:00",
-  "automatic_retry_allowed": false
+  "automatic_retry_allowed": false,
+  "armed_at": "2026-12-28T01:47:35.673529+00:00"
 }
