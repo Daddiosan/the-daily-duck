@@ -1,9 +1,9 @@
 {
-  "state": "POST26_ARMED",
+  "state": "26_POSTED",
   "issue26": "2026-12-26",
   "issue27": "2026-12-27",
   "old27_id": "2137353367555019090",
-  "posted26": false,
+  "posted26": true,
   "reposted27": false,
   "old27_deleted": true,
   "image26_sha256": "e9af730eb49857ffdda3df3372e638d4bde5efa57fba297f7e2cbad91d33a5c8",
@@ -30,5 +30,9 @@
   "automatic_retry_allowed": false,
   "armed_at": "2026-12-28T01:47:39.384047+00:00",
   "delete_attempted_at": "2026-12-28T01:47:37.410563+00:00",
-  "deleted_at": "2026-12-28T01:47:37.537464+00:00"
+  "deleted_at": "2026-12-28T01:47:37.537464+00:00",
+  "post26_attempted_at": "2026-12-28T01:47:41.269167+00:00",
+  "new26_id": "2137364836602216680",
+  "new26_url": "https://x.com/i/web/status/2137364836602216680",
+  "post26_at": "2026-12-28T01:47:42.355466+00:00"
 }
