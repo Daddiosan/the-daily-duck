@@ -1,11 +1,11 @@
 {
-  "state": "DELETE_ARMED",
+  "state": "27_DELETED",
   "issue26": "2026-12-26",
   "issue27": "2026-12-27",
   "old27_id": "2137353367555019090",
   "posted26": false,
   "reposted27": false,
-  "old27_deleted": false,
+  "old27_deleted": true,
   "image26_sha256": "e9af730eb49857ffdda3df3372e638d4bde5efa57fba297f7e2cbad91d33a5c8",
   "card26_sha256": "015cde97609228c67d2bfe4197c5959b22add6c7e125de1d951c782cd97cdbd9",
   "card27_sha256": "a8ca1bcb1af46945c163d76f61a051ca8a7ff5ab76cf9f8ed140d2fb1d57d47f",
@@ -28,5 +28,7 @@
   },
   "at": "2026-12-28T01:47:32.634410+00:00",
   "automatic_retry_allowed": false,
-  "armed_at": "2026-12-28T01:47:35.673529+00:00"
+  "armed_at": "2026-12-28T01:47:35.673529+00:00",
+  "delete_attempted_at": "2026-12-28T01:47:37.410563+00:00",
+  "deleted_at": "2026-12-28T01:47:37.537464+00:00"
 }
