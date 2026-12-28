@@ -29,6 +29,35 @@
     "published": true
   },
   {
+    "date": "2026-12-26",
+    "displayDate": "December 26, 2026",
+    "slug": "hidden-herb",
+    "title": "HIDDEN HERB",
+    "duckName": "Hidden Herb",
+    "storyTitleEn": "ROME'S LONG-LOST FLAVOR",
+    "storyTitleJa": "絶滅したと思われていた古代ローマの植物、隠れて生き延びていた可能性",
+    "image": "assets/ducks/2026-12-26-hidden-herb.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Hidden Herb",
+    "imageAltJa": "Hidden HerbをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "Silphium was antiquity's favorite culinary herb, so highly prized by ancient Romans that it was thought to have been loved into extinction. However, new insights suggest this mysterious plant may have actually survived, remaining hidden in plain sight for two thousand years.",
+    "storyJa": "シルフィウムは古代ローマ人に非常に珍重された、大昔のお気に入りの料理用ハーブであり、愛されるあまり絶滅したと考えられていました。しかし新たな見解によると、この神秘的な植物は実は2000年もの間、ごく身近な場所に隠れて生き延びていた可能性があるようです。",
+    "duckEn": "I was just playing the ultimate 2,000-year game of hide-and-seek!",
+    "duckJa": "2000年がかりの究極のかくれんぼをしていただけなんだよ！",
+    "sourceLabel": "ScienceDaily Offbeat",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+    "archiveSummaryEn": "A mysterious ancient Roman herb thought to be loved into extinction may have actually been hiding in plain sight for 2,000 years.",
+    "archiveSummaryJa": "愛されるあまり絶滅したと思われていた古代ローマの神秘的なハーブが、実は2000年間身近な場所に隠れて生き延びていたかもしれません。",
+    "reasonEn": "A mysterious ancient Roman herb thought to be loved into extinction may have actually been hiding in plain sight for 2,000 years.",
+    "reasonJa": "愛されるあまり絶滅したと思われていた古代ローマの神秘的なハーブが、実は2000年間身近な場所に隠れて生き延びていたかもしれません。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-25",
     "displayDate": "December 25, 2026",
     "slug": "puzzle-baboon",
