@@ -1,0 +1,31 @@
+{
+  "state": "PREPARED",
+  "issue26": "2026-12-26",
+  "issue27": "2026-12-27",
+  "old27_id": "2137353367555019090",
+  "posted26": false,
+  "reposted27": false,
+  "old27_deleted": false,
+  "image26_sha256": "e9af730eb49857ffdda3df3372e638d4bde5efa57fba297f7e2cbad91d33a5c8",
+  "card26_sha256": "015cde97609228c67d2bfe4197c5959b22add6c7e125de1d951c782cd97cdbd9",
+  "card27_sha256": "a8ca1bcb1af46945c163d76f61a051ca8a7ff5ab76cf9f8ed140d2fb1d57d47f",
+  "post26_text": "A mysterious ancient Roman herb thought to be loved into extinction may have actually been hiding in plain sight for 2,000 years.\n\nhttps://www.thedailyduck.ai/ducks/2026-12-26/",
+  "post27_text": "Scientists found missing nutrients that boost bee colonies up to 15-fold! A sweet win for pollinators.\n\nhttps://www.thedailyduck.ai/ducks/2026-12-27/",
+  "scan26": {
+    "found": false,
+    "pages_scanned": 1,
+    "posts_scanned": 17,
+    "scan_start": "2026-12-25T00:00:00Z",
+    "complete": true
+  },
+  "scan27": {
+    "found": true,
+    "post_id": "2137353367555019090",
+    "post_url": "https://x.com/i/web/status/2137353367555019090",
+    "pages_scanned": 1,
+    "posts_scanned": 17,
+    "scan_start": "2026-12-25T00:00:00Z"
+  },
+  "at": "2026-12-28T01:47:32.634410+00:00",
+  "automatic_retry_allowed": false
+}
