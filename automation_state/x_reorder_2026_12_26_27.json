@@ -1,10 +1,10 @@
 {
-  "state": "POST27_ARMED",
+  "state": "27_REPOSTED",
   "issue26": "2026-12-26",
   "issue27": "2026-12-27",
   "old27_id": "2137353367555019090",
   "posted26": true,
-  "reposted27": false,
+  "reposted27": true,
   "old27_deleted": true,
   "image26_sha256": "e9af730eb49857ffdda3df3372e638d4bde5efa57fba297f7e2cbad91d33a5c8",
   "card26_sha256": "015cde97609228c67d2bfe4197c5959b22add6c7e125de1d951c782cd97cdbd9",
@@ -34,5 +34,10 @@
   "post26_attempted_at": "2026-12-28T01:47:41.269167+00:00",
   "new26_id": "2137364836602216680",
   "new26_url": "https://x.com/i/web/status/2137364836602216680",
-  "post26_at": "2026-12-28T01:47:42.355466+00:00"
+  "post26_at": "2026-12-28T01:47:42.355466+00:00",
+  "post27_attempted_at": "2026-12-28T01:47:46.679098+00:00",
+  "new27_media_id": "2137364857053757440",
+  "new27_id": "2137364859595411857",
+  "new27_url": "https://x.com/i/web/status/2137364859595411857",
+  "post27_at": "2026-12-28T01:47:47.786860+00:00"
 }
