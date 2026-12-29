@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-29",
+    "displayDate": "December 29, 2026",
+    "slug": "big-sting-duck",
+    "title": "BIG STING DUCK",
+    "duckName": "Big Sting Duck",
+    "storyTitleEn": "TAILS OF THE PAST: A COFFEE-TABLE-SIZED SURPRISE!",
+    "storyTitleJa": "木が存在する前、コーヒーテーブルほどのサソリが地球を歩いていた",
+    "image": "assets/ducks/2026-12-29-big-sting-duck.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Big Sting Duck",
+    "imageAltJa": "Big Sting DuckをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "Prehistory had some truly enormous surprises. A scorpion the size of a coffee table once roamed Earth, before trees existed. The image is both astonishing and amusing—a reminder that the ancient world could be wonderfully strange.",
+    "storyJa": "先史時代には、本当に巨大な驚きが存在しました。木がまだ存在していなかった頃、コーヒーテーブルほどの大きさのサソリが地球を歩き回っていたのです。その姿を想像すると驚きと面白さが同時にこみ上げます。はるかな昔の世界は、実に不思議でスケールの大きな場所だったのです。",
+    "duckEn": "This duck is keeping a very respectful distance from the ancient giant.",
+    "duckJa": "この古代の巨人には、かなり距離をとっておこう。",
+    "sourceLabel": "ScienceDaily Offbeat",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+    "archiveSummaryEn": "Before trees existed, a scorpion the size of a coffee table roamed Earth. Prehistory was wonderfully strange—and seriously oversized.",
+    "archiveSummaryJa": "木が存在する前、コーヒーテーブルほどの大きさのサソリが地球を歩いていました。先史時代は不思議で、しかもスケールが大きすぎます。",
+    "reasonEn": "Before trees existed, a scorpion the size of a coffee table roamed Earth. Prehistory was wonderfully strange—and seriously oversized.",
+    "reasonJa": "木が存在する前、コーヒーテーブルほどの大きさのサソリが地球を歩いていました。先史時代は不思議で、しかもスケールが大きすぎます。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-28",
     "displayDate": "December 28, 2026",
     "slug": "joyful-calls-duck",
