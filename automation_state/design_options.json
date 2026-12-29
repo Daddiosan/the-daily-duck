@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-29",
   "generated_at": "2026-12-29T13:33:00.489520+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-29/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 2,
+  "selected_image_concept": {
+    "number": 2,
+    "title_en": "Prehistoric Sandstone Canyon",
+    "concept_en": "A dramatic yet bright red-sandstone ancient valley with strange rocky terraces and low prehistoric shrubs under a sunny sky. The coffee-table-sized giant scorpion wanders across a broad flat sandstone plateau. High above on a sunlit ledge, the friendly yellow duck mascot sits comfortably, holding tiny toy-sized binoculars to observe the giant safely from above.",
+    "composition_en": "Wide cinematic landscape. Multi-layered rock formations create depth. The coffee-table-sized scorpion is clearly visible on a central flat sandstone terrace. On a higher rocky ledge in the upper-left foreground, the cute yellow duck mascot is seated, gazing down with a playful, curious expression. Soft warm shadows, crisp sunbeams.",
+    "generation_prompt_en": "Horizontal editorial landscape photo-style image of a prehistoric red sandstone canyon under bright sunlight, devoid of tall trees. On a broad flat rock terrace in the center, a large scorpion the size of a coffee table walks along the stone. On a higher rock ledge in the foreground, a cute yellow duck mascot with dark shiny eyes and an orange beak sits safely, looking down curiously. Warm earthy tones, vibrant red rock, crisp detail, editorial quality.",
+    "alt_en": "A cute yellow duck mascot watching a giant coffee-table-sized scorpion from a safe high rock ledge in a red sandstone prehistoric valley.",
+    "title_ja": "赤砂岩の太古の峡谷",
+    "concept_ja": "太陽の光が降り注ぐ、木々の存在しない赤い砂岩の古代谷。段々になった不思議な岩のテラスを、コーヒーテーブルほどもある巨大なサソリがのんびりと歩いています。見上げるような高い岩棚の上では、黄色いアヒルのマスコットが座り、安全な場所から興味津々にそのスケールを見下ろしています。",
+    "composition_ja": "奥行きのあるワイドな風景構図。中央の平らな砂岩テラスにコーヒーテーブル大のサソリを配置。左手前上の高い岩棚に、かわいい黄色のアヒルのマスコットを配置し、下を見下ろす愛らしい表情を描く。あたたかな日差しと砂岩の赤が美しいコントラストを生む演出。",
+    "alt_ja": "赤い砂岩の峡谷で、高い岩棚からコーヒーテーブルほどの巨大サソリを観察する黄色いアヒルのイラスト。"
+  },
+  "selected_image_number": 2,
+  "selected_title_number": 2,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "TAILS OF THE PAST: A COFFEE-TABLE-SIZED SURPRISE!",
+  "final_selection_reply": "2",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-29T17:42:56.568479+00:00"
 }
