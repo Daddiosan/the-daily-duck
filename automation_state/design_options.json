@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2026-12-30",
   "generated_at": "2026-12-30T08:59:27.925569+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2026-12-30/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 2,
+  "selected_image_concept": {
+    "number": 2,
+    "title_en": "The Giant Paper Canvas",
+    "concept_en": "The yellow duck mascot sits on a clean wooden floor surrounded by colorful crayons, holding a crayon next to a giant paper roll filled with imaginative doodles.",
+    "composition_en": "A 3/4 high angle landscape view showing the yellow duck seated on a warm wooden floor in front of a sprawling white paper roll. Vibrant wax crayons are scattered neatly around. The paper is decorated with colorful hand-drawn swirls and stars.",
+    "generation_prompt_en": "Editorial styled visual, horizontal landscape view. The recognizable yellow duck mascot with an orange beak, glossy dark eyes, and a cute feather tuft sits on a clean light-wood floor. Spread across the floor is a wide paper roll covered in colorful hand-drawn stars, suns, and playful swirls made with crayons. Soft realistic studio lighting, tidy visual arrangement, warm playful tone, vibrant pastel accents, crisp photography style, no text, no logos.",
+    "alt_en": "A friendly yellow duck sitting on a light wooden floor surrounded by crayons and a long sheet of paper filled with colorful drawn patterns.",
+    "title_ja": "巨大な紙の自由キャンバス",
+    "concept_ja": "明るい木目の床に広げた大きなロール紙の上で、クレヨンを手にして楽しそうにお絵かきに没頭するアヒルのマスコット。",
+    "composition_ja": "俯瞰気味の3/4アングルで捉えた横長構図。明るい木目の床に白く大きな用紙が広がり、アヒルの周りにはカラフルなクレヨンが散らばっている。紙には夢のあるイラストが伸びやかに描かれている。",
+    "alt_ja": "木目の床に広げた大きな紙とクレヨンに囲まれ、伸び伸びとお絵かきを楽しむ黄色いアヒル。"
+  },
+  "selected_image_number": 2,
+  "selected_title_number": 2,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "FROM BOREDOM TO BRAINSTORMS",
+  "final_selection_reply": "2",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2026-12-30T11:15:25.299699+00:00"
 }
