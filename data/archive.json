@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-30",
+    "displayDate": "December 30, 2026",
+    "slug": "boredom-buster-duck",
+    "title": "BOREDOM BUSTER DUCK",
+    "duckName": "Boredom Buster Duck",
+    "storyTitleEn": "FROM BOREDOM TO BRAINSTORMS",
+    "storyTitleJa": "長期休みの「退屈」をクリエイティブな機会に変える発想",
+    "image": "assets/ducks/2026-12-30-boredom-buster-duck.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Boredom Buster Duck",
+    "imageAltJa": "Boredom Buster DuckをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "When school breaks arrive, children often announce that they are bored. However, experts suggest viewing this familiar complaint as an opportunity rather than a problem. Given time and space, boredom can inspire children to explore their imagination, invent new games, and unlock their creative spark.",
+    "storyJa": "学校が休みになると、子どもたちから「退屈だ」という声が上がりがちです。しかし、このよくある発言は困りごとではなくチャンスとして捉えることができます。時間とゆとりを与えることで、退屈は子どもたちの想像力を刺激し、新しい遊びの発明や創造性の開花へとつながります。",
+    "duckEn": "Boredom is just creative energy waiting to happen!",
+    "duckJa": "退屈は、創造的なエネルギーが動き出すのを待っている時間です！",
+    "sourceLabel": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-im-booorrrred-parents-approach-big.html",
+    "archiveSummaryEn": "Hearing 'I'm bored' during school breaks? It might just be the spark children need to unlock their creativity!",
+    "archiveSummaryJa": "休みに「退屈だー！」と言われていませんか？それは子どもたちが創造力を発揮する最高のきっかけかもしれません！",
+    "reasonEn": "Hearing 'I'm bored' during school breaks? It might just be the spark children need to unlock their creativity!",
+    "reasonJa": "休みに「退屈だー！」と言われていませんか？それは子どもたちが創造力を発揮する最高のきっかけかもしれません！",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-29",
     "displayDate": "December 29, 2026",
     "slug": "big-sting-duck",

@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2026-12-30T11:15:57.959744+00:00",
+  "issue_date": "2026-12-30",
+  "image": "assets/ducks/2026-12-30-boredom-buster-duck.png",
+  "page": "ducks/2026-12-30/index.html",
+  "title": "FROM BOREDOM TO BRAINSTORMS",
+  "duck_name": "Boredom Buster Duck",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}
