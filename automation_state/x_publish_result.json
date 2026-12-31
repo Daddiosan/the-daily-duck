@@ -1,0 +1,30 @@
+{
+  "action": "X_POSTED",
+  "at": "2026-12-31T21:04:37.970796+00:00",
+  "issue_date": "2026-12-31",
+  "x_post_id": "2138743150684311578",
+  "x_post_url": "https://x.com/i/web/status/2138743150684311578",
+  "x_media_id": "2138743148041875456",
+  "image_path": "automation_images/x/2026-12-31-x-card.png",
+  "post_text": "Science brings good news: most people actually stick with their New Year's resolutions!\n\nhttps://www.thedailyduck.ai/ducks/2026-12-31/",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "secondary_language": null,
+    "post_order": [
+      "en",
+      "url"
+    ],
+    "max_weighted_length": 280,
+    "weighted_length": 112
+  },
+  "response": {
+    "data": {
+      "edit_history_tweet_ids": [
+        ""
+      ],
+      "id": "2138743150684311578",
+      "text": "Science brings good news: most people actually stick with their New Year's resolutions!\n\nhttps://t.co/Gfk47jYsJb https://t.co/Jstxrgv7MZ"
+    }
+  }
+}
