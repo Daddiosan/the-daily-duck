@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2026-12-31T21:03:55.209344+00:00",
+  "issue_date": "2026-12-31",
+  "image": "assets/ducks/2026-12-31-resolution-duck.png",
+  "page": "ducks/2026-12-31/index.html",
+  "title": "THE RESOLUTION REVOLUTION",
+  "duck_name": "Resolution Duck",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}
