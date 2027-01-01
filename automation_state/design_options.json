@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2027-01-01",
   "generated_at": "2027-01-01T07:27:35.966559+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2027-01-01/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 1,
+  "selected_image_concept": {
+    "number": 1,
+    "title_en": "The Red Carpet Hype Master",
+    "concept_en": "A charismatic yellow mascot duck dressed as a high-energy party hype host on a glowing VIP stage, holding a mini vintage microphone and spreading energetic joy.",
+    "composition_en": "Horizontal landscape framing. In the foreground center, a friendly yellow duck with large dark glossy eyes, orange beak, and small head feather tuft wears a bright festive blazer and holds a tiny microphone with an expressive, warm open-beak smile. Background features warm bokeh lights, festive golden confetti hovering softly, and a rich warm color palette.",
+    "generation_prompt_en": "Clean modern editorial photograph of a friendly yellow duck mascot with dark glossy eyes, orange beak, and small feather tuft. The duck wears a vibrant modern blazer and holds a small micro-microphone like a party hype host. Shot in horizontal landscape composition on a warm, illuminated stage with subtle golden bokeh lights and floating sparkles. High visual quality, studio lighting, warm celebratory atmosphere, no text, no logo.",
+    "alt_en": "A cheerful yellow duck mascot holding a microphone on an illuminated stage surrounded by glowing festive lights.",
+    "title_ja": "レッドカーペットのハイプマスター",
+    "concept_ja": "華やかなVIPステージでマイクを手にするアヒルのマスコット。会場を熱狂の渦に包むハイプマンの雰囲気をキュートに表現。",
+    "composition_ja": "横長構図。中央に温かい表情のアヒルマスコット（大きな黒目、オレンジのクチバシ、頭の羽冠）を配置。背景には温かみのあるボケ光と金色の紙吹雪が舞い、主役にスポットライトが当たる現代的なエディトリアルデザイン。",
+    "alt_ja": "イルミネーション輝くステージでマイクを握る、明るく愛らしい黄色のアヒルのマスコット。"
+  },
+  "selected_image_number": 1,
+  "selected_title_number": 1,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "BILL-IEVE THE HYPE!",
+  "final_selection_reply": "1",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2027-01-01T09:28:55.727985+00:00"
 }
