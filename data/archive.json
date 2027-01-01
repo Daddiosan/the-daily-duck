@@ -1,5 +1,34 @@
 [
   {
+    "date": "2027-01-01",
+    "displayDate": "January 1, 2027",
+    "slug": "hype-duck",
+    "title": "HYPE DUCK",
+    "duckName": "Hype Duck",
+    "storyTitleEn": "BILL-IEVE THE HYPE!",
+    "storyTitleJa": "ナイジェリアで「人を褒めちぎるプロ」が大人気ビジネスになった理由",
+    "image": "assets/ducks/2027-01-01-hype-duck.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Hype Duck",
+    "imageAltJa": "Hype DuckをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "In Nigeria, the tradition of praising individuals has evolved into a vibrant business. Professional hypemen and praise-singers bring energy to celebrations, ensuring partygoers feel like true royalty while keeping ancient tradition alive in a modern way.",
+    "storyJa": "ナイジェリアでは、人々を褒め称える伝統が活気あるビジネスへと進化しています。プロのハイプマンやプロの褒め手たちが祝宴を盛り上げ、パーティーの参加者をまるで本物の王族のような気分にさせながら、古代の伝統を現代的な形で引き継いでいます。",
+    "duckEn": "Quack! Everyone deserves a professional hype crew!",
+    "duckJa": "クワッ！みんなにも自分専属の褒め手チームが必要だね！",
+    "sourceLabel": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-praisesingers-hypemen-nigeria-flattery-business.html",
+    "archiveSummaryEn": "Discover how Nigeria turned traditional praise-singing into a modern business that makes partygoers feel like royalty!",
+    "archiveSummaryJa": "パーティー参加者を王族気分にさせる！ナイジェリアで伝統の「褒め手」が現代のビジネスへと進化したお話。",
+    "reasonEn": "Discover how Nigeria turned traditional praise-singing into a modern business that makes partygoers feel like royalty!",
+    "reasonJa": "パーティー参加者を王族気分にさせる！ナイジェリアで伝統の「褒め手」が現代のビジネスへと進化したお話。",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2026-12-31",
     "displayDate": "December 31, 2026",
     "slug": "resolution-duck",

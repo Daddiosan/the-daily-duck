@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2027-01-01T09:29:27.712413+00:00",
+  "issue_date": "2027-01-01",
+  "image": "assets/ducks/2027-01-01-hype-duck.png",
+  "page": "ducks/2027-01-01/index.html",
+  "title": "BILL-IEVE THE HYPE!",
+  "duck_name": "Hype Duck",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}
