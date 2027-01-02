@@ -1,5 +1,5 @@
 {
-  "state": "WAITING_FINAL_SELECTION",
+  "state": "DESIGN_SELECTED_READY_TO_PUBLISH",
   "issue_date": "2027-01-02",
   "generated_at": "2027-01-02T02:51:01.339519+00:00",
   "approved_story": {
@@ -708,10 +708,21 @@
   "preview_batch_number": 1,
   "preview_batch_path": "automation_images/design_previews/2027-01-02/batch_01",
   "preview_candidate_count": 3,
-  "selected_image_concept_number": null,
-  "selected_image_concept": null,
-  "selected_image_number": null,
-  "selected_title_number": null,
+  "selected_image_concept_number": 2,
+  "selected_image_concept": {
+    "number": 2,
+    "title_en": "Voyage Through Time",
+    "concept_en": "An atmospheric harbor sunset scene where the Daily Duck mascot stands on a historic cobblestone pier, gazing at a glowing glass showcase containing the polar relic while an 1890s wooden sailing vessel is visible in the misty background.",
+    "composition_en": "Landscape composition. The cute yellow duck mascot, wearing a small cozy blue wool scarf, stands on the left side of a wet cobblestone dock at dusk. In the center, an illuminated glass pedestal displays the penguin bone souvenir. Across the misty harbor water in the soft background, the silhouette of a vintage 1890s polar exploration ship floats gracefully under a warm golden twilight sky.",
+    "generation_prompt_en": "Charming landscape editorial artwork featuring the Daily Duck mascot, a recognizable yellow duck with glossy black eyes and an orange beak, wearing a knitted blue scarf while standing on a historic dock pier at golden hour. The duck gazes at a illuminated glass display pedestal housing a golden-lit polar bone relic. In the soft misty background across calm water, a vintage 1890s polar wooden exploration ship is silhouetted against a warm orange sunset. Clean visual composition, high quality, no text.",
+    "alt_en": "The Daily Duck mascot in a blue scarf looking at a glass display case with a polar bone artifact on a historic harbor dock at sunset with an old ship in the distance.",
+    "title_ja": "時を超える航海",
+    "concept_ja": "夕暮れ時の港のドックで、アヒル隊長がライトアップされたガラスケースの中の極地遺品を見つめ、背景の霧の中に1890年代の探検船が浮かび上がるノスタルジックなコンセプト。",
+    "composition_ja": "横長構図。青いニットのマフラーを巻いた可愛い黄色のアヒル隊長が石畳の港に立ち、輝くガラスケース内のペンギン骨の記念品を温かく見つめています。背景の静かな海には、夕焼けのグラデーションの中に1890年代の木造極地探検船のシルエットが優美に浮かんでいます。",
+    "alt_ja": "夕暮れの港のドックで、ガラスケースに入った極地の骨の遺品を見つめるマフラー姿のDaily Duckマスコットと遠くに見える古風な探検船。"
+  },
+  "selected_image_number": 2,
+  "selected_title_number": 2,
   "design_flow": {
     "selection_turns_after_gate_a": 1,
     "concept_count": 3,
@@ -748,5 +759,9 @@
     "next_3_command": "NEXT 3",
     "full_width_supported": true,
     "next_state": "READY_TO_PUBLISH"
-  }
+  },
+  "selected_title": "THE ULTIMATE COLD CASE!",
+  "final_selection_reply": "2",
+  "final_selection_sender": "kobakoba_jp2002@yahoo.co.jp",
+  "final_selected_at": "2027-01-02T10:49:38.908780+00:00"
 }
