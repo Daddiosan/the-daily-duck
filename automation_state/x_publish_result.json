@@ -1,0 +1,30 @@
+{
+  "action": "X_POSTED",
+  "at": "2027-01-02T10:51:36.680816+00:00",
+  "issue_date": "2027-01-02",
+  "x_post_id": "2139313654571188341",
+  "x_post_url": "https://x.com/i/web/status/2139313654571188341",
+  "x_media_id": "2139313652570406913",
+  "image_path": "automation_images/x/2027-01-02-x-card.png",
+  "post_text": "An emperor penguin bone found in a Belgian dock was traced back to a historic 1890s Antarctic expedition!\n\nhttps://www.thedailyduck.ai/ducks/2027-01-02/",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "secondary_language": null,
+    "post_order": [
+      "en",
+      "url"
+    ],
+    "max_weighted_length": 280,
+    "weighted_length": 130
+  },
+  "response": {
+    "data": {
+      "edit_history_tweet_ids": [
+        ""
+      ],
+      "id": "2139313654571188341",
+      "text": "An emperor penguin bone found in a Belgian dock was traced back to a historic 1890s Antarctic expedition!\n\nhttps://t.co/AUaesXMwSG https://t.co/CzskYKXgw6"
+    }
+  }
+}
