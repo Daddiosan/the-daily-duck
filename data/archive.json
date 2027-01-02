@@ -1,5 +1,34 @@
 [
   {
+    "date": "2027-01-02",
+    "displayDate": "January 2, 2027",
+    "slug": "antarctic-relic",
+    "title": "ANTARCTIC RELIC",
+    "duckName": "Antarctic Relic",
+    "storyTitleEn": "THE ULTIMATE COLD CASE!",
+    "storyTitleJa": "アントワープのドックで見つかったコウテイペンギンの骨、1890年代の南極探検隊に由来",
+    "image": "assets/ducks/2027-01-02-antarctic-relic.png",
+    "imageAltEn": "The Daily Duck yellow duck mascot for Antarctic Relic",
+    "imageAltJa": "Antarctic RelicをテーマにしたThe Daily Duckの黄色いダック",
+    "storyEn": "A mysterious emperor penguin vertebra discovered in an Antwerp shipping dock in Belgium has been linked to a historic 1890s Belgian Antarctic expedition. Researchers believe the bone was brought back as a souvenir from the early polar voyage.",
+    "storyJa": "ベルギーのアントワープ港のドックで発見された神秘的なコウテイペンギンの椎骨が、1890年代に行われた歴史的なベルギー南極探検隊に由来するものであることが判明しました。初期の極地探検の記念品として持ち帰られたと考えられています。",
+    "duckEn": "Quack! A penguin souvenir that traveled all the way from the 1890s!",
+    "duckJa": "クワッ！1890年代から遥々やってきたペンギンの記念品だね！",
+    "sourceLabel": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
+    "archiveSummaryEn": "An emperor penguin bone found in a Belgian dock was traced back to a historic 1890s Antarctic expedition!",
+    "archiveSummaryJa": "ベルギーのドックで見つかったコウテイペンギンの骨が、1890年代の歴史的な南極探検隊の遺品と特定されました！",
+    "reasonEn": "An emperor penguin bone found in a Belgian dock was traced back to a historic 1890s Antarctic expedition!",
+    "reasonJa": "ベルギーのドックで見つかったコウテイペンギンの骨が、1890年代の歴史的な南極探検隊の遺品と特定されました！",
+    "languagePolicy": {
+      "primaryLanguage": "en",
+      "canonicalLanguage": "en",
+      "translationLanguage": "ja",
+      "translationSource": "english_master"
+    },
+    "published": true
+  },
+  {
     "date": "2027-01-01",
     "displayDate": "January 1, 2027",
     "slug": "hype-duck",

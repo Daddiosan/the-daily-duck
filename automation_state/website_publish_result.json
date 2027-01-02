@@ -1,0 +1,14 @@
+{
+  "action": "PUBLISHED",
+  "at": "2027-01-02T10:50:36.171279+00:00",
+  "issue_date": "2027-01-02",
+  "image": "assets/ducks/2027-01-02-antarctic-relic.png",
+  "page": "ducks/2027-01-02/index.html",
+  "title": "THE ULTIMATE COLD CASE!",
+  "duck_name": "Antarctic Relic",
+  "language_policy": {
+    "primary_language": "en",
+    "canonical_language": "en",
+    "translation_language": "ja"
+  }
+}
